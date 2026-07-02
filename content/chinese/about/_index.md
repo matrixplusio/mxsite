@@ -9,7 +9,7 @@ stats:
   - value: "2021"
     label: "公司创立"
   - value: "3000+"
-    label: "mxsec 装机主机"
+    label: "mxcwpp 装机主机"
   - value: "4"
     label: "开源核心产品"
 
@@ -21,7 +21,7 @@ business_lines:
     title: "网络安全"
     description: "工程驱动的企业安全产品与服务，从开源平台到驻场交付一体化覆盖。"
     points:
-      - "mxsec-platform · 开源云工作负载保护 (CWPP)"
+      - "mxcwpp · 开源云工作负载保护 (CWPP)"
       - "mxid · 企业身份与访问管理 (EIAM)"
       - "安全测试 · 渗透 / 代码审计 / 攻防演练"
       - "驻场服务 · 安全工程师长期驻场支持"
@@ -81,7 +81,7 @@ milestones:
     title: "电子商务与专业培训上线"
   - date: "2026"
     title: "MatrixPlus 品牌发布 · 四款核心产品开源"
-    description: "推出 MatrixPlus 科技品牌，一次性开源 **mxsec-platform** (CWPP, 已在 3000+ 台主机部署)、**mxid** (EIAM)、**mxcmdb** (CMDB) 与 **ticketdesk** (工单告警) 四款产品 (AGPL-3.0)，形成覆盖资产、安全、身份与运营的完整开源底座。"
+    description: "推出 MatrixPlus 科技品牌，一次性开源 **mxcwpp** (CWPP, 已在 3000+ 台主机部署)、**mxid** (EIAM)、**mxcmdb** (CMDB) 与 **ticketdesk** (工单告警) 四款产品 (AGPL-3.0)，形成覆盖资产、安全、身份与运营的完整开源底座。"
 ---
 
 

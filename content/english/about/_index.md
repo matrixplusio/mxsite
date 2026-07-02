@@ -9,7 +9,7 @@ stats:
   - value: "2021"
     label: "Founded"
   - value: "3000+"
-    label: "mxsec production hosts"
+    label: "mxcwpp production hosts"
   - value: "4"
     label: "Open-source products"
     label: "Team size"
@@ -22,7 +22,7 @@ business_lines:
     title: "Cybersecurity"
     description: "Engineering-driven enterprise security products and services — from open-source platforms to on-site delivery."
     points:
-      - "mxsec-platform · Open-source CWPP"
+      - "mxcwpp · Open-source CWPP"
       - "mxid · Enterprise Identity & Access Management"
       - "Security testing · pentest / code audit / red team"
       - "On-site services · long-term engineer placement"
@@ -84,7 +84,7 @@ milestones:
     description: "We built an in-house live-commerce team with source-factory partnerships across the region, and ran multiple cohorts of cybersecurity, live-host, and e-commerce-operations training — serving more than a thousand students."
   - date: "2026"
     title: "MatrixPlus brand · four core products open-sourced"
-    description: "We launched the MatrixPlus technology brand and open-sourced four products at once: **mxsec-platform** (CWPP, now running on 3000+ production hosts), **mxid** (EIAM), **mxcmdb** (CMDB), and **ticketdesk** (ticketing & alert orchestration) — all AGPL-3.0, together forming an open-source backbone across assets, security, identity, and operations."
+    description: "We launched the MatrixPlus technology brand and open-sourced four products at once: **mxcwpp** (CWPP, now running on 3000+ production hosts), **mxid** (EIAM), **mxcmdb** (CMDB), and **ticketdesk** (ticketing & alert orchestration) — all AGPL-3.0, together forming an open-source backbone across assets, security, identity, and operations."
 ---
 
 
