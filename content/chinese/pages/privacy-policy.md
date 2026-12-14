@@ -13,7 +13,7 @@ _最近更新：2026-12-14 · 生效日期：2026-06-07_
 
 ## 1. 关于我们（个人信息处理者）
 
-- **个人信息处理者**：字节矩阵（深圳）科技有限公司
+- **个人信息处理者**：Kerbos
 - **品牌**：MatrixPlus
 - **联系方式**：[contact@matrixplus.io](mailto:contact@matrixplus.io)
 

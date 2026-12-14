@@ -13,7 +13,7 @@ We commit to collecting information on a **minimum-necessary** basis and to proc
 
 ## 1. About us (the data controller)
 
-- **Data controller**: Bytematrix (Shenzhen) Technology Co., Ltd.
+- **Data controller**: Kerbos
 - **Brand**: MatrixPlus
 - **Contact**: [contact@matrixplus.io](mailto:contact@matrixplus.io)
 
