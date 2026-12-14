@@ -27,6 +27,7 @@ google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>"
 custom_script = ""
 # copyright
+copyright = "© 2021 – 2026 MatrixPlus"
 
 # Preloader
 # preloader module: https://github.com/gethugothemes/hugo-modules/tree/master/components/preloader
@@ -73,6 +74,8 @@ content = ""
 # seo meta data for OpenGraph / Twitter Card
 # seo module: https://github.com/gethugothemes/hugo-modules/tree/master/seo-tools/basic-seo
 [metadata]
+keywords = ["MatrixPlus", "CWPP", "EIAM", "CMDB", "Ticketing", "Cloud Security", "Identity", "云安全", "身份认证", "工单系统", "直播电商"]
+description = "MatrixPlus — 一支互联网团队, 致力于做开源世界里最好的安全产品, 围绕网络安全、软件研发与运维、电子商务、专业培训四大业务板块, 开源 mxcwpp、mxid、mxcmdb、ticketdesk 四款核心产品。"
 author = "MatrixPlus"
 twitter = ""
 image = "images/og-image.png"

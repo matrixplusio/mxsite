@@ -9,3 +9,4 @@ social:
     link: https://github.com/matrixplusio
 ---
 
+The MatrixPlus team: engineers, security researchers, and platform builders from around the world — the team behind **mxcwpp** and **mxid**.

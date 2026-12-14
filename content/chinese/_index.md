@@ -4,6 +4,7 @@
 hero:
   eyebrow: "开源安全平台 · 工程服务"
   title: "让企业的安全与基础设施<br>可见、可控、可审计"
+  content: "MatrixPlus 是一支互联网团队，成员来自全球各地。我们的目标是做开源世界里最好的安全产品：覆盖工作负载安全、身份、资产与工单，并以渗透测试、护网驻场与研发运维服务，帮助企业把安全真正落到生产环境。"
   primary:
     label: "预约交流"
     link: "/contact/"
@@ -67,6 +68,12 @@ products:
       desc: "告警自动建单、可视化审批流，让每一条告警都有人跟进、有记录可查。"
       link: "/products/ticketdesk/"
       icon: "ticket"
+    - name: "mxwaf"
+      tag: "Web 应用防火墙 · WAF"
+      badge: "预览版 · 即将开源"
+      desc: "WAF 与入口网关合一，在转发流量的同一条路径上检测并拦截攻击。内测中，欢迎试用。"
+      link: "/products/mxwaf/"
+      icon: "wall"
   flow:
     title: "一条安全告警，在 MatrixPlus 里怎么走完"
     steps:

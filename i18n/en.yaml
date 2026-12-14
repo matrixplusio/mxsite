@@ -13,6 +13,7 @@ search_navigate: to navigate
 search_select: to select
 search_close: to close
 nav_button: Contact us
+copyright: "© 2021 – 2026 MatrixPlus"
 privacy: Privacy
 contact_email_title: Email
 contact_email_desc: For partnership, sales, support, or any general inquiry.
@@ -23,11 +24,13 @@ contact_demo_desc: An online demo run by an engineer, built around your scenario
 contact_demo_cta: Book a demo →
 contact_demo_subject: Demo request
 contact_demo_body: "Company:\nProduct (mxcwpp / mxid / mxcmdb / ticketdesk):\nHosts or users:\nPreferred time:\nWhat you want to solve:"
-contact_company_title: Company
+contact_company_title: About the team
+contact_company_legal: MatrixPlus is an internet team
 contact_company_location: Team members around the world
 contact_response_note: We typically respond within 1–2 business days.
 milestones_title: Milestones
 back_to_top: Back to top
+footer_tagline: An internet team building the best security products in open source.
 footer_col_products: Products
 footer_col_services: Services & solutions
 footer_col_company: About

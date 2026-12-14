@@ -40,6 +40,31 @@ products:
         label: "Commercial"
         description: "Production at scale: HA, multi-tenancy, compliance, SLA, long-term support."
 
+  - key: "mxwaf"
+    tag: "Web application firewall · WAF"
+    name: "mxwaf"
+    tagline: "WAF and ingress gateway in one"
+    status:
+      key: "beta"
+      label: "Preview · Private beta"
+    description: "Inspects and blocks attacks on the same path that routes your traffic. Built on unmodified Envoy with a Rust detection engine, configured through the Kubernetes Gateway API, and set to observe before it blocks. The preview is not recommended for protecting production."
+    detail_url: "/products/mxwaf/"
+    contact_url: "/contact/"
+    highlights:
+      - "ModSecurity rule language and OWASP CRS"
+      - "Semantic analysis for SQLi, XSS, and more"
+      - "IP lists, rate limits, and waiting room"
+      - "OIDC, JWT, and client certificates"
+      - "Gateway API routing with gRPC and WebSocket"
+      - "Blocking switched on per site or route"
+      - "One-click false-positive clearing, audited"
+      - "Alerts, Prometheus metrics, access logs"
+    editions:
+      - name: "Preview"
+        open: false
+        label: "Open source soon"
+        description: "Version 0.1 is in private beta, to be open-sourced under AGPL-3.0. Contact us to try it early."
+
   - key: "mxcmdb"
     tag: "Configuration · CMDB"
     name: "mxcmdb"

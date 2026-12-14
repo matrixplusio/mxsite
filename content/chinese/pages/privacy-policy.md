@@ -5,13 +5,15 @@ description: "MatrixPlus 在 matrixplus.io 及旗下产品中收集、使用与�
 draft: false
 ---
 
-_最近更新：2026-12-12 · 生效日期：2026-06-07_
+_最近更新：2026-12-14 · 生效日期：2026-06-07_
 
+本隐私政策（"本政策"）说明 **MatrixPlus**（以下简称"我们"）在您访问 [matrixplus.io](https://matrixplus.io) 及使用我们提供的产品与服务时，如何收集、使用、保存与保护您的个人信息。
 
 我们承诺以**最小必要**为原则收集信息，并以符合中华人民共和国《个人信息保护法》（PIPL）、《网络安全法》及欧盟《通用数据保护条例》（GDPR）的方式处理您的数据。
 
 ## 1. 关于我们（个人信息处理者）
 
+- **个人信息处理者**：字节矩阵（深圳）科技有限公司
 - **品牌**：MatrixPlus
 - **联系方式**：[contact@matrixplus.io](mailto:contact@matrixplus.io)
 

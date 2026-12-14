@@ -1,6 +1,7 @@
 ---
 title: "About Us"
 meta_title: "About Us — MatrixPlus"
+description: "MatrixPlus is an internet team with members around the world, building the best security products in open source and delivering across cybersecurity, software engineering & operations, e-commerce, and professional training."
 layout: "about"
 draft: false
 
@@ -73,6 +74,8 @@ strengths:
 milestones_title: "Milestones"
 milestones:
   - date: "2021"
+    title: "Team founded"
+    description: "A team of security engineers came together and began taking on security and engineering projects, the way engineers do."
   - date: "2022"
     title: "Cybersecurity + Engineering & Ops launched"
     description: "We launched the cybersecurity line (platform development, on-site services, and security testing) alongside our software engineering and operations business."
@@ -84,6 +87,7 @@ milestones:
     description: "Under the MatrixPlus name we open-sourced four products at once: **mxcwpp** (CWPP, now running on 3000+ production hosts), **mxid** (EIAM), **mxcmdb** (CMDB), and **ticketdesk** (ticketing & alert orchestration), together forming an open-source backbone across assets, security, identity, and operations."
 ---
 
+**MatrixPlus is an internet team with members around the world.**
 
 Our goal is simple: **build the best security products in open source.** We take engineering capability hardened on real projects and open it up as open-source products, professional services, and hands-on courses. Around the internet and digitalization, we invest in four directions — **cybersecurity, software engineering & operations, e-commerce, and professional training** — connected through technology, supply chain, and education into a "build, sell, teach" loop.
 

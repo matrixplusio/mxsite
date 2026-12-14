@@ -4,6 +4,7 @@
 hero:
   eyebrow: "Open-source security platform · Engineering services"
   title: "Security and infrastructure<br>you can see, control, and audit"
+  content: "MatrixPlus is an internet team with members around the world. Our goal is to build the best security products in open source — spanning workload security, identity, assets, and ticketing — backed by penetration testing, red/blue-team engagements, and engineering services that put security into production."
   primary:
     label: "Talk to us"
     link: "/contact/"
@@ -67,6 +68,12 @@ products:
       desc: "Alerts become tickets automatically and flow through visual approvals, so every alert has an owner and an audit trail."
       link: "/products/ticketdesk/"
       icon: "ticket"
+    - name: "mxwaf"
+      tag: "Web application firewall · WAF"
+      badge: "Preview · Open source soon"
+      desc: "WAF and ingress gateway in one: inspects and blocks attacks on the same path that routes your traffic. Now in private beta."
+      link: "/products/mxwaf/"
+      icon: "wall"
   flow:
     title: "How one security alert travels through MatrixPlus"
     steps:

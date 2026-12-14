@@ -5,13 +5,15 @@ description: "How MatrixPlus collects, uses, and protects information on matrixp
 draft: false
 ---
 
-_Last updated: 2026-12-12 · Effective date: 2026-06-07_
+_Last updated: 2026-12-14 · Effective date: 2026-06-07_
 
+This Privacy Policy ("Policy") explains how **MatrixPlus** ("we") collects, uses, retains, and protects your personal information when you visit [matrixplus.io](https://matrixplus.io) or use our products and services.
 
 We commit to collecting information on a **minimum-necessary** basis and to processing your data in a manner consistent with China's Personal Information Protection Law (PIPL), the Cybersecurity Law, and the EU General Data Protection Regulation (GDPR).
 
 ## 1. About us (the data controller)
 
+- **Data controller**: Bytematrix (Shenzhen) Technology Co., Ltd.
 - **Brand**: MatrixPlus
 - **Contact**: [contact@matrixplus.io](mailto:contact@matrixplus.io)
 

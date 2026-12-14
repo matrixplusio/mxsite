@@ -12,3 +12,4 @@ social:
     link: https://github.com/matrixplusio
 ---
 
+MatrixPlus 团队：来自全球各地的工程师、安全研究员与平台构建者 —— **mxcwpp** 与 **mxid** 背后的团队。

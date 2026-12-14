@@ -37,6 +37,7 @@ categories:
     status:
       key: "active"
       label: "Established"
+    description: "Open source and industry ecosystem. We bet on the open-core strategy and share engineering capability and practice with our partners."
     we_offer:
       - "Long-term open-source project maintenance and community operations"
       - "Engineering capability shared across business lines"
@@ -49,8 +50,6 @@ categories:
     partners:
       - name: "GitHub · matrixplusio organization"
         note: "Home of mxcwpp and other open-source projects"
-        note: "Project delivery and engineering execution capability"
-        note: "Digitalization and compliance capability exchange"
 
   - key: "channel"
     tag: "Channel"

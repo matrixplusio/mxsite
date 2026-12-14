@@ -10,6 +10,7 @@ tags: ["matrixplus", "team", "open source", "launch"]
 draft: false
 ---
 
+Today, **MatrixPlus** — an internet team with members around the world — is launching. Alongside it, releasing the first four products in our portfolio as open source. This is our first blog post; let's use it for a proper introduction.
 
 ## Who we are
 

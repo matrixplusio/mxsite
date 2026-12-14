@@ -91,10 +91,9 @@ solutions:
     case_label: "查看研发案例"
 
 # 资质与认证
-credentials_title: "资质与认证"
-credentials_subtitle: "团队持有行业核心认证，公司资质正在按客户场景逐步申请。"
+credentials_title: "团队资质"
+credentials_subtitle: "核心工程师持有行业认可的安全认证。"
 credentials_team_label: "团队认证"
-credentials_company_label: "公司资质"
 credentials_team:
   - name: "CISP · 注册信息安全专业人员"
     badge: "CISP"
@@ -108,22 +107,6 @@ credentials_team:
   - name: "CCSK · Certificate of Cloud Security Knowledge"
     badge: "CCSK"
     description: "云安全联盟（CSA）颁发，覆盖云架构、云治理、数据安全等领域。"
-credentials_company:
-    status: "active"
-    status_label: "已注册"
-  - name: "CCRC 信息安全服务资质"
-    status: "pending"
-    status_label: "筹备中"
-    description: "面向政企交付的关键资质，按客户场景需求推进。"
-  - name: "ISO 27001 信息安全管理体系"
-    status: "pending"
-    status_label: "筹备中"
-    description: "面向跨国与金融客户的国际信息安全标准。"
-  - name: "其他行业资质"
-    status: "planned"
-    status_label: "按需申请"
-    description: "等保测评、ITSS、CMMI 等资质按客户与项目实际需要逐步申请。"
-
 # 能力组合矩阵 (展示每行业用了哪些业务板块)
 matrix_title: "能力组合矩阵"
 matrix_subtitle: "安全、研发运维与培训能力可以按行业组合，下表是典型搭配。"

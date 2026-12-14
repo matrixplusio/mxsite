@@ -40,6 +40,31 @@ products:
         label: "商业授权"
         description: "面向生产规模化客户。HA、多租户、合规、SLA 与长期支持。"
 
+  - key: "mxwaf"
+    tag: "Web 应用防火墙 · WAF"
+    name: "mxwaf"
+    tagline: "WAF 与入口网关合一"
+    status:
+      key: "beta"
+      label: "预览版 · 内测中"
+    description: "在转发流量的同一条路径上检测并拦截攻击。基于原版 Envoy 与 Rust 检测引擎，用 Kubernetes Gateway API 接入，默认先观察、再拦截。预览版不推荐用于生产防护。"
+    detail_url: "/products/mxwaf/"
+    contact_url: "/contact/"
+    highlights:
+      - "兼容 ModSecurity 规则语法与 OWASP CRS"
+      - "SQL 注入、XSS、命令注入等语义分析"
+      - "IP 黑白名单、频率限制与等候室"
+      - "OIDC、JWT 与客户端证书认证"
+      - "Gateway API 路由，支持 gRPC 与 WebSocket"
+      - "按站点或路由逐个打开拦截"
+      - "误报一键放行，操作留审计"
+      - "告警通知、Prometheus 指标与访问日志"
+    editions:
+      - name: "预览版 · Preview"
+        open: false
+        label: "即将开源"
+        description: "0.1 版内测中，即将以 AGPL-3.0 协议开源。想提前试用，欢迎联系我们。"
+
   - key: "mxcmdb"
     tag: "配置管理 · CMDB"
     name: "mxcmdb"

@@ -169,13 +169,13 @@
           </div>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-6">
+        <div class="grid gap-6 {{ if .Params.credentials_company }}md:grid-cols-2{{ end }}">
           {{ with .Params.credentials_team }}
             <div class="rounded-2xl border border-border dark:border-darkmode-border p-8">
               <div class="text-primary dark:text-darkmode-primary text-xs font-semibold tracking-widest uppercase mb-3">
                 {{ $.Params.credentials_team_label | default "团队认证" }}
               </div>
-              <ul class="space-y-3">
+              <ul class="{{ if $.Params.credentials_company }}space-y-3{{ else }}grid gap-x-10 gap-y-5 md:grid-cols-2{{ end }}">
                 {{ range . }}
                   <li class="flex items-start gap-3">
                     <span class="shrink-0 inline-flex h-8 w-19 items-center justify-center rounded-lg whitespace-nowrap bg-primary/10 dark:bg-darkmode-primary/10 text-primary dark:text-darkmode-primary text-xs font-bold">

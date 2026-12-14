@@ -13,6 +13,7 @@ search_navigate: 切换
 search_select: 选择
 search_close: 关闭
 nav_button: 联系我们
+copyright: "© 2021 – 2026 MatrixPlus"
 privacy: 隐私政策
 contact_email_title: 邮箱
 contact_email_desc: 合作、销售、支持或任何咨询，都可以通过邮件联系我们。
@@ -23,11 +24,13 @@ contact_demo_desc: 由工程师线上演示，按您的场景讲。点击后会�
 contact_demo_cta: 预约演示 →
 contact_demo_subject: 预约演示
 contact_demo_body: "公司：\n想看的产品（mxcwpp / mxid / mxcmdb / ticketdesk）：\n主机或用户规模：\n期望时间：\n想解决的问题："
-contact_company_title: 公司信息
+contact_company_title: 关于团队
+contact_company_legal: MatrixPlus 是一支互联网团队
 contact_company_location: 团队成员分布于全球各地
 contact_response_note: 我们通常在 1–2 个工作日内回复。
 milestones_title: 里程碑
 back_to_top: 返回顶部
+footer_tagline: 一支互联网团队，致力于做开源世界里最好的安全产品。
 footer_col_products: 产品
 footer_col_services: 服务与方案
 footer_col_company: 关于

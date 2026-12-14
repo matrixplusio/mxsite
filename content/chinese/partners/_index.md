@@ -39,6 +39,7 @@ categories:
     status:
       key: "active"
       label: "已建立"
+    description: "围绕开源与产业生态展开合作。我们坚持开源核心战略，也与生态伙伴共享工程能力与实践经验。"
     we_offer:
       - "开源项目长期维护与社区运营"
       - "工程能力跨业务输出"
@@ -51,8 +52,6 @@ categories:
     partners:
       - name: "GitHub · matrixplusio 开源组织"
         note: "mxcwpp 等开源项目托管"
-        note: "工程项目交付与施工能力协同"
-        note: "数字化与合规能力相互支持"
 
   - key: "channel"
     tag: "渠道合作"

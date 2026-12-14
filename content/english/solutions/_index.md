@@ -91,9 +91,8 @@ solutions:
 
 # Credentials
 credentials_title: "Credentials"
-credentials_subtitle: "Our team holds core industry certifications; company-level qualifications are pursued progressively as customer scenarios require."
+credentials_subtitle: "Our engineers hold widely recognized security certifications."
 credentials_team_label: "Team certifications"
-credentials_company_label: "Company qualifications"
 credentials_team:
   - name: "CISP · Certified Information Security Professional"
     badge: "CISP"
@@ -107,23 +106,6 @@ credentials_team:
   - name: "CCSK · Certificate of Cloud Security Knowledge"
     badge: "CCSK"
     description: "Issued by the Cloud Security Alliance, covering cloud architecture, governance, and data security."
-credentials_company:
-    status: "active"
-    status_label: "Registered"
-    description: "The founding entity behind MatrixPlus; verifiable on China's National Enterprise Credit Information Publicity System."
-  - name: "CCRC Information Security Service Qualification"
-    status: "pending"
-    status_label: "In progress"
-    description: "Key qualification for government and enterprise delivery, pursued in line with customer requirements."
-  - name: "ISO 27001 ISMS"
-    status: "pending"
-    status_label: "In progress"
-    description: "International information security standard for multinational and financial customers."
-  - name: "Other industry qualifications"
-    status: "planned"
-    status_label: "On demand"
-    description: "MLPS assessment, ITSS, CMMI, and others — pursued as specific customer projects require."
-
 # Capability matrix
 matrix_title: "Capability matrix"
 matrix_subtitle: "Security, engineering, and training can be combined per industry. Typical combinations are shown below."

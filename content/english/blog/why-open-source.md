@@ -10,6 +10,7 @@ tags: ["open source", "agpl", "matrixplus", "security products"]
 draft: false
 ---
 
+MatrixPlus is an internet team with members around the world. Our goal fits in one sentence: **build the best security products in open source.**
 
 People often ask: why open-source a security product? Doesn't publishing the code make it easier for attackers to find bugs? This post answers that.
 

@@ -107,11 +107,11 @@
         {{ partial "home-heading" . }}
         <div class="grid gap-6 md:grid-cols-2">
           {{ range .items }}
-            <a href="{{ .link | relLangURL }}" class="group flex gap-5 rounded-2xl border border-border dark:border-darkmode-border p-7 transition hover:border-primary dark:hover:border-darkmode-primary hover:shadow-lg">
+            <a href="{{ .link | relLangURL }}" class="group md:last:odd:col-span-2 flex gap-5 rounded-2xl border border-border dark:border-darkmode-border p-7 transition hover:border-primary dark:hover:border-darkmode-primary hover:shadow-lg">
               <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 dark:bg-darkmode-primary/15 text-primary dark:text-darkmode-primary">{{ partial "home-icon" .icon }}</div>
               <div>
                 <div class="mb-1 text-xs font-semibold uppercase tracking-widest text-primary dark:text-darkmode-primary">{{ .tag }}</div>
-                <h3 class="mb-2 text-h5 font-bold">{{ .name }}</h3>
+                <h3 class="mb-2 text-h5 font-bold">{{ .name }}{{ with .badge }} <span class="ml-1 inline-block whitespace-nowrap rounded-full bg-amber-500/10 px-2 py-1 align-middle text-[11px] font-semibold text-amber-600 dark:text-amber-400">{{ . }}</span>{{ end }}</h3>
                 <p class="mb-4 text-sm leading-relaxed">{{ .desc }}</p>
                 <span class="text-sm font-semibold text-text-dark dark:text-darkmode-text-dark group-hover:text-primary dark:group-hover:text-darkmode-primary">{{ $.Params.products.more_label }} <i class="fa fa-arrow-right pl-1 text-xs transition group-hover:translate-x-1"></i></span>
               </div>
