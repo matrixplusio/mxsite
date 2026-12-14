@@ -83,7 +83,7 @@ milestones:
     title: "电子商务与专业培训上线"
     description: "组建自营直播带货团队，与源头工厂建立合作；推出多期网络安全、带货主播与电商运营培训，累计服务上千名学员。"
   - date: "2026"
-    title: "MatrixPlus 发布 · 四款核心产品开源"
+    title: "MatrixPlus 发布 · 核心产品陆续开源"
     description: "以 MatrixPlus 之名一次性开源 **mxcwpp** (CWPP, 已在 3000+ 台主机部署)、**mxid** (EIAM)、**mxcmdb** (CMDB) 与 **ticketdesk** (工单告警) 四款产品，形成覆盖资产、安全、身份与运营的完整开源底座。"
 ---
 

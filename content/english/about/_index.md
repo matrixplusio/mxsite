@@ -83,7 +83,7 @@ milestones:
     title: "E-commerce and Training go live"
     description: "We built an in-house live-commerce team with source-factory partnerships, and ran multiple cohorts of cybersecurity, live-host, and e-commerce-operations training — serving more than a thousand students."
   - date: "2026"
-    title: "MatrixPlus launches · four core products open-sourced"
+    title: "MatrixPlus launches · core products going open source"
     description: "Under the MatrixPlus name we open-sourced four products at once: **mxcwpp** (CWPP, now running on 3000+ production hosts), **mxid** (EIAM), **mxcmdb** (CMDB), and **ticketdesk** (ticketing & alert orchestration), together forming an open-source backbone across assets, security, identity, and operations."
 ---
 
