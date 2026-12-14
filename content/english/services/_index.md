@@ -53,6 +53,7 @@ categories:
       - "Studio hardware setup, lighting, and equipment calibration"
       - "SKU selection, pricing, and listing configuration"
       - "Managed live-commerce ops (account / host / traffic / data)"
+      - "Host incubation platform (our own live-commerce studios)"
       - "Direct source-factory selection"
       - "Customer-service scripts and after-sales flow"
       - "Cross-border channel integration (Shopee, etc.)"

@@ -1,5 +1,16 @@
 /* MatrixPlus custom overrides */
 
+/* 换行：标题和短说明各行长度均匀，避免末行只剩两三个字。
+   用 balance 而不是 pretty：pretty 对中文几乎不起作用。
+   文章正文（.content）段落长，均匀换行会让右边空出一大块，只用 pretty。 */
+h1, h2, h3, h4, h5, h6,
+main :is(p, li, li span, .items-start > span, figcaption):not(.content *) {
+  text-wrap: balance;
+}
+.content :is(p, li) {
+  text-wrap: pretty;
+}
+
 /* Footer social icons: ghost/outline style, no solid block */
 .social-icons li a {
   @apply h-9 w-9 rounded-full;
@@ -66,4 +77,252 @@ footer .lg\:col-3 ul.social-icons {
   background-image:
     radial-gradient(circle at 25% 25%, rgba(129, 140, 248, 0.35) 0, transparent 40%),
     radial-gradient(circle at 75% 75%, rgba(79, 70, 229, 0.4) 0, transparent 45%);
+}
+
+/* ===== 资源中心手册 / 白皮书的 PDF 版式 =====
+   PDF 由无头 Chrome 打印 layouts/document.html 生成，这里的规则只在打印时生效，网页不受影响。
+   封面单独一页、无页边距（@page :first）；正文页脚用 @page 边距盒放站点名和页码（Chrome 131+ 支持）。 */
+@page {
+  size: A4;
+  margin: 20mm 0 18mm 0;
+  @bottom-left {
+    padding-left: 18mm;
+    content: "MatrixPlus · matrixplus.io";
+    font: 7.5pt Inter, "PingFang SC", sans-serif;
+    color: #94a3b8;
+  }
+  @bottom-right {
+    padding-right: 18mm;
+    content: counter(page) " / " counter(pages);
+    font: 7.5pt Inter, "PingFang SC", sans-serif;
+    color: #94a3b8;
+  }
+}
+@page :first {
+  margin: 0;
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+@media print {
+  html, body {
+    background: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  header, footer, #back-to-top, body > .fixed {
+    display: none !important;
+  }
+
+  /* 封面 */
+  /* 左右页边距必须各页一致且为 0：Chrome 按第一页的版心宽度排整篇，封面要无边距铺满，
+     所以所有页左右边距都是 0，正文左右留白改由 .doc-section / .doc-toc 的内边距提供。 */
+  .doc-cover {
+    box-sizing: border-box;
+    width: 210mm;
+    height: 297mm;
+    padding: 26mm 22mm 22mm;
+    flex-direction: column;
+    justify-content: space-between;
+    break-after: page;
+    color: #fff;
+    background:
+      radial-gradient(circle at 85% 18%, rgba(129, 140, 248, 0.45) 0, transparent 38%),
+      radial-gradient(circle at 10% 90%, rgba(99, 102, 241, 0.35) 0, transparent 42%),
+      linear-gradient(150deg, #1e1b4b 0%, #312e81 55%, #4338ca 100%);
+  }
+  .doc-cover-logo { height: 13mm; width: auto; }
+  .doc-cover-eyebrow {
+    display: inline-block;
+    margin-bottom: 8mm;
+    padding: 1.5mm 4mm;
+    border: 0.6pt solid rgba(255, 255, 255, 0.55);
+    border-radius: 999px;
+    font-size: 10pt;
+    letter-spacing: 0.12em;
+    color: #e0e7ff;
+  }
+  .doc-cover-title {
+    margin: 0 0 7mm;
+    max-width: 150mm;
+    font-size: 30pt;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #fff !important;
+  }
+  .doc-cover-desc {
+    max-width: 145mm;
+    margin: 0;
+    font-size: 12pt;
+    line-height: 1.7;
+    color: #c7d2fe;
+  }
+  .doc-cover-main {
+    padding-left: 6mm;
+    border-left: 2.5pt solid #818cf8;
+  }
+  .doc-cover-bottom {
+    font-size: 9pt;
+    line-height: 1.8;
+    color: #a5b4fc;
+  }
+  .doc-cover-bottom p { margin: 0; color: inherit; }
+
+  /* 目录页 */
+  .doc-toc { break-after: page; padding: 0 18mm; }
+  .doc-toc #TableOfContents { background: none !important; padding: 0 !important; }
+  .doc-toc-title {
+    margin: 0 0 6mm;
+    padding-bottom: 3mm;
+    border-bottom: 1.2pt solid #4f46e5;
+    font-size: 18pt;
+    color: #1e1b4b;
+  }
+  .doc-toc ol, .doc-toc ul { list-style: none; margin: 0; padding: 0; }
+  .doc-toc #TableOfContents > ol > li,
+  .doc-toc #TableOfContents > ul > li {
+    padding: 2.4mm 0;
+    border-bottom: 0.5pt solid #e5e7eb;
+    font-size: 11pt;
+    font-weight: 600;
+  }
+  .doc-toc li li {
+    padding: 0.8mm 0 0 6mm;
+    border: 0;
+    font-size: 9.5pt;
+    font-weight: 400;
+  }
+  .doc-toc a { color: #1f2937; text-decoration: none; }
+  .doc-toc li li a { color: #6b7280; }
+
+  /* 版心：去掉网页的容器宽度、栅格和留白 */
+  .doc-section { padding: 0 18mm !important; }
+  .doc-section .container,
+  .doc-section .row,
+  .doc-col {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    flex: none !important;
+  }
+
+  /* 正文 */
+  .content.doc-body {
+    font-size: 10pt;
+    line-height: 1.75;
+    color: #1f2937;
+  }
+  .content.doc-body p,
+  .content.doc-body li {
+    font-size: 10pt !important;
+    line-height: 1.75 !important;
+    color: #374151 !important;
+    margin-top: 0.35em;
+    margin-bottom: 0.35em;
+  }
+  .content.doc-body h2 {
+    margin: 9mm 0 3.5mm !important;
+    padding-bottom: 2mm;
+    border-bottom: 1pt solid #c7d2fe;
+    font-size: 16pt !important;
+    line-height: 1.35 !important;
+    color: #312e81 !important;
+    break-after: avoid;
+  }
+  .content.doc-body h3 {
+    margin: 6mm 0 2mm !important;
+    font-size: 12.5pt !important;
+    line-height: 1.4 !important;
+    color: #111827 !important;
+    break-after: avoid;
+  }
+  .content.doc-body h4 {
+    font-size: 10.5pt !important;
+    color: #111827 !important;
+  }
+  .content.doc-body strong { color: #111827 !important; }
+  .content.doc-body a {
+    color: #4338ca !important;
+    text-decoration: none;
+  }
+  .content.doc-body ul,
+  .content.doc-body ol {
+    margin: 0.4em 0;
+    padding-left: 1.3em;
+  }
+  .content.doc-body li::marker { color: #6366f1; }
+  .content.doc-body li > ul,
+  .content.doc-body li > ol { margin: 0.15em 0; }
+  .content.doc-body code {
+    padding: 0.1em 0.35em;
+    border-radius: 3px;
+    background: #f1f5f9;
+    font-size: 8.5pt;
+    color: #1e1b4b;
+  }
+  .content.doc-body code::before,
+  .content.doc-body code::after { content: none; }
+  .content.doc-body pre {
+    background: #f8fafc !important;
+    border: 0.5pt solid #e2e8f0;
+    font-size: 8.5pt;
+    break-inside: avoid;
+  }
+
+  /* 表格：去掉网页的圆角外框和大内边距 */
+  .content.doc-body table {
+    width: 100%;
+    margin: 3mm 0 4mm;
+    border-collapse: collapse;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    font-size: 8.8pt;
+    break-inside: auto;
+  }
+  .content.doc-body table::before { content: none !important; }
+  .content.doc-body thead { background: #eef2ff !important; }
+  .content.doc-body th {
+    padding: 2.2mm 2.6mm !important;
+    border-bottom: 1pt solid #a5b4fc;
+    text-align: left;
+    font-size: 8.8pt;
+    font-weight: 700;
+    color: #312e81 !important;
+  }
+  .content.doc-body td {
+    padding: 2mm 2.6mm !important;
+    border-bottom: 0.5pt solid #e5e7eb;
+    vertical-align: top;
+    font-size: 8.8pt;
+    line-height: 1.6;
+    color: #374151 !important;
+  }
+  .content.doc-body tr { break-inside: avoid; }
+
+  /* 提示框（如「尚未在生产环境验证」「版本说明」） */
+  .content.doc-body blockquote {
+    margin: 3mm 0;
+    padding: 2.5mm 4mm !important;
+    border: 0 !important;
+    border-left: 2.5pt solid #6366f1 !important;
+    border-radius: 0 !important;
+    background: #f5f7ff !important;
+    font-family: inherit !important;
+    font-size: 9.5pt !important;
+    font-style: normal;
+    break-inside: avoid;
+  }
+  .content.doc-body blockquote p::before,
+  .content.doc-body blockquote p::after { content: none !important; }
+  .content.doc-body blockquote p {
+    margin: 0;
+    font-size: 9.5pt !important;
+    color: #3730a3 !important;
+  }
+
+  /* 脚注：去掉分隔线和回跳箭头 */
+  .content.doc-body .footnotes hr { display: none; }
+  .content.doc-body .footnotes li { font-size: 8.8pt !important; line-height: 1.6 !important; }
+  .content.doc-body .footnote-backref { display: none; }
 }

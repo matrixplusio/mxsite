@@ -28,7 +28,7 @@ projects:
     license: "AGPL-3.0 (Community) · Commercial (Enterprise)"
     language: "Go · TypeScript"
     category: "CWPP / cloud-native security"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxcwpp"
     product_url: "/en/products/mxcwpp/"
     description: "mxcwpp is a Cloud Workload Protection Platform for the cloud-native era — unified protection across hosts, containers, and Kubernetes. The Community Edition is fully open source — auditable and extensible. The Enterprise Edition targets production-scale customers with high availability, multi-tenancy, and SLA support."
     features:
@@ -49,7 +49,7 @@ projects:
         points:
           - "Full detection and scanning capability"
           - "Single-host or small-cluster deployment"
-          - "Community docs and GitHub Discussions"
+          - "Community docs and GitHub Issues"
           - "Fully open to forking and extension"
       - name: "Enterprise Edition"
         license:
@@ -66,46 +66,45 @@ projects:
   - key: "mxcmdb"
     tag: "Configuration · CMDB"
     name: "mxcmdb"
-    tagline: "Open-source IT asset and configuration management database"
+    tagline: "Open-source IT asset management and operations console"
     status:
       key: "public"
       label: "Open source"
     license: "AGPL-3.0 (Community) · Commercial (Enterprise)"
     language: "Go · TypeScript"
     category: "CMDB / configuration management"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/mxcmdb"
     product_url: "/en/products/mxcmdb/"
-    description: "Put all enterprise IT assets — domains, servers, services, network devices, certificates — into one graph. Community Edition is fully open; Enterprise Edition targets scale-out and multi-group governance."
+    description: "Record ownership of physical servers, VMs, cloud hosts, and network devices, and run SSH keys, batch execution, web terminals, and audit from the same console, with no agent on target hosts."
     features:
-      - "Multi-type asset models (domains / hosts / services / devices / certificates)"
-      - "Relationship graph and topology visualization"
-      - "Agent discovery + agentless scanning"
-      - "Cloud resource sync (Alibaba / Tencent / AWS / GCP)"
-      - "Custom asset types and fields"
-      - "REST API + webhooks"
-      - "Native integration with mxcwpp / mxid / ticketdesk"
-      - "Audit trail and change history"
+      - "Asset inventory (physical / VM / cloud host / network device / cabinet)"
+      - "Project, owner, department, environment, and custom tags"
+      - "Agentless collection over SSH"
+      - "SSH key deployment, revocation, and rotation"
+      - "Batch commands, playbooks, and file distribution"
+      - "Web terminal with session recording and playback"
+      - "IP address management (IPAM)"
+      - "Approval flow and audit log"
     editions:
       - name: "Community Edition"
         license:
           open: true
           label: "AGPL-3.0 · open"
-        description: "Full CMDB core, free and open."
+        description: "Every asset management and operations feature, free and open."
         points:
-          - "All asset models and graph capability"
-          - "Agent / scanning discovery engine"
-          - "Full REST API"
-          - "Community and GitHub Discussions support"
+          - "Asset inventory and agentless collection"
+          - "SSH keys, batch execution, and web terminal"
+          - "Approvals, audit, and IPAM"
+          - "GitHub Issues support"
       - name: "Enterprise Edition"
         license:
           open: false
           label: "Commercial"
-        description: "Built for scale-out and multi-group governance."
+        description: "For organizations that need service guarantees."
         points:
-          - "HA clusters and multi-tenancy"
-          - "Cross-group merged view with isolation"
-          - "Deep integration (ITSM / CI/CD / SIEM)"
-          - "SLA support and version maintenance"
+          - "Deployment and upgrade support"
+          - "Custom integration with existing systems"
+          - "Long-term maintenance"
 
   - key: "ticketdesk"
     tag: "Ticketing & Service Desk"
@@ -114,10 +113,10 @@ projects:
     status:
       key: "public"
       label: "Open source"
-    license: "AGPL-3.0 (Community) · Commercial (Enterprise)"
+    license: "MIT (Community) · Commercial (Enterprise)"
     language: "Go · TypeScript"
     category: "ITSM / ticketing"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/ticketdesk"
     product_url: "/en/products/ticketdesk/"
     description: "Open-source ticketing for IT, security, and customer support teams — multi-channel intake, SLA, automated workflows, and a customer portal. Community Edition is fully open; Enterprise Edition targets large-scale support and compliance audit scenarios."
     features:
@@ -127,13 +126,13 @@ projects:
       - "Visual workflow editor"
       - "Customer self-service portal and knowledge base"
       - "Reports, dashboards, and exports"
-      - "Linked with mxcmdb / mxcwpp / mxid"
+      - "Linked with mxcwpp / mxid"
       - "Full REST API"
     editions:
       - name: "Community Edition"
         license:
           open: true
-          label: "AGPL-3.0 · open"
+          label: "MIT · open"
         description: "Full ticketing and service desk, free and open."
         points:
           - "End-to-end ticket lifecycle"
@@ -148,7 +147,7 @@ projects:
         points:
           - "HA deployment and multi-tenancy"
           - "Compliance audit and evidence export"
-          - "Deep integration (CMDB / security / IM)"
+          - "Deep integration (security / IM)"
           - "SLA support and version maintenance"
 
   - key: "mxid"
@@ -161,7 +160,7 @@ projects:
     license: "AGPL-3.0 (Community) · Commercial (Enterprise)"
     language: "Go · TypeScript"
     category: "EIAM / identity governance"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxid"
     product_url: "/en/products/mxid/"
     description: "mxid is a unified Enterprise Identity & Access Management platform. The Community Edition open-sources the full EIAM core — teams can build their own identity foundation on top of it. The Enterprise Edition targets large-scale enterprise governance with HA, compliance, and long-term support."
     features:
@@ -227,9 +226,9 @@ contribute:
   - icon: "🤝"
     title: "Pull Request"
     description: "Contribute code — all levels welcome."
-  - icon: "💬"
-    title: "Discussions"
-    description: "Talk to the team and the community on GitHub Discussions."
+  - icon: "🔒"
+    title: "Security reports"
+    description: "Found a security issue? Email contact@matrixplus.io and tell us privately."
 
 cta_title: "Bring open standards to your next project"
 cta_subtitle: "Need an enterprise deployment, a custom integration, or long-term operational support? We stand behind it."

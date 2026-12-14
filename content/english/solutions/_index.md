@@ -1,20 +1,20 @@
 ---
 title: "Industry Solutions"
 meta_title: "Industry Solutions — MatrixPlus"
-description: "MatrixPlus composes its four capability domains — security, engineering, commerce, and training — into industry-specific solutions."
+description: "MatrixPlus combines security, engineering, and training into industry-specific solutions."
 layout: "solutions"
 draft: false
 
 # Stats band
 stats:
-  - value: "6"
+  - value: "5"
     label: "Industries served"
-  - value: "4"
+  - value: "3"
     label: "Composable domains"
-  - value: "10+"
-    label: "Active customers"
-  - value: "0"
-    label: "Lock-in clauses"
+  - value: "4"
+    label: "Open-source core products"
+  - value: "AGPL / MIT"
+    label: "Core product license"
 
 label_offering: "What we deliver"
 label_capabilities: "Key capabilities"
@@ -61,7 +61,7 @@ solutions:
       - "Group-aligned security audit and reporting"
     capabilities: ["mxcwpp", "On-site Service", "Code Audit", "Security Operations"]
     case_link: "/en/cases/#security"
-    case_label: "See UK-group case"
+    case_label: "See multinational-group case"
 
   - key: "internet"
     industry: "Internet / SaaS"
@@ -75,19 +75,6 @@ solutions:
     capabilities: ["mxcwpp", "DevSecOps", "Custom dev", "SRE"]
     case_link: "/en/cases/#engineering"
     case_label: "See engineering case"
-
-  - key: "live-commerce"
-    industry: "Live commerce brands & factories"
-    title: "End-to-end live commerce, from factory to host"
-    challenge: "Factories have inventory but no creators; brands have budget but no live-commerce muscle; independent hosts lack inventory, studios, and ops. The chain is long, inefficient, and trust-poor."
-    offering:
-      - "Source factories ↔ live channel direct connection"
-      - "Host incubation platform (selection / scheduling / settlement)"
-      - "Fully managed live-commerce ops and studio setup co-pilot"
-      - "Cross-border channels including Shopee"
-    capabilities: ["Managed Ops", "Host Incubation", "Studio Setup", "Cross-border"]
-    case_link: "/en/cases/#commerce"
-    case_label: "See commerce cases"
 
   - key: "gaming"
     industry: "Gaming & interactive"
@@ -111,9 +98,19 @@ credentials_team:
   - name: "CISP · Certified Information Security Professional"
     badge: "CISP"
     description: "Core security engineers hold CISP, covering MLPS consulting, penetration testing, and security audit work."
+  - name: "CISP-PTE · CISP Penetration Testing Engineer"
+    badge: "CISP-PTE"
+    description: "CNITSEC's specialist certification for penetration testing."
+  - name: "CISSP · Certified Information Systems Security Professional"
+    badge: "CISSP"
+    description: "Issued by ISC2, covering eight domains including risk management, security architecture, and security operations."
+  - name: "CCSK · Certificate of Cloud Security Knowledge"
+    badge: "CCSK"
+    description: "Issued by the Cloud Security Alliance, covering cloud architecture, governance, and data security."
 credentials_company:
     status: "active"
     status_label: "Registered"
+    description: "The founding entity behind MatrixPlus; verifiable on China's National Enterprise Credit Information Publicity System."
   - name: "CCRC Information Security Service Qualification"
     status: "pending"
     status_label: "In progress"
@@ -129,23 +126,21 @@ credentials_company:
 
 # Capability matrix
 matrix_title: "Capability matrix"
-matrix_subtitle: "MatrixPlus's four capability domains compose freely per industry. Typical combinations are shown below."
+matrix_subtitle: "Security, engineering, and training can be combined per industry. Typical combinations are shown below."
 matrix_industry_header: "Industry"
-matrix_columns: ["Security", "Engineering", "Commerce", "Training"]
+matrix_columns: ["Security", "Engineering", "Training"]
 matrix_legend_core: "Primary"
 matrix_legend_support: "Supporting"
 matrix_legend_none: "Not applicable"
 matrix:
   - industry: "Financial services"
-    marks: ["core", "support", "none", "support"]
+    marks: ["core", "support", "support"]
   - industry: "Government & SOEs"
-    marks: ["core", "support", "none", "support"]
+    marks: ["core", "support", "support"]
   - industry: "Multinationals"
-    marks: ["core", "support", "none", "none"]
+    marks: ["core", "support", "none"]
   - industry: "Internet / SaaS"
-    marks: ["core", "core", "none", "support"]
-  - industry: "Live commerce brands & factories"
-    marks: ["none", "support", "core", "support"]
+    marks: ["core", "core", "support"]
   - industry: "Gaming & interactive"
-    marks: ["core", "core", "none", "none"]
+    marks: ["core", "core", "none"]
 ---

@@ -1,27 +1,27 @@
 ---
 title: "Case Studies"
 meta_title: "Case Studies — MatrixPlus"
-description: "Real MatrixPlus deployments across cybersecurity, software engineering & operations, e-commerce, and professional training."
+description: "MatrixPlus deployments across cybersecurity and software engineering & operations."
 layout: "cases"
 draft: false
 
 # Stats band
 stats:
-  - value: "7"
-    label: "Production deployments"
+  - value: "3"
+    label: "Case studies"
+  - value: "2"
+    label: "Business lines"
   - value: "4"
-    label: "Business lines covered"
-  - value: "10+"
-    label: "Active customers"
-  - value: "0"
-    label: "Major security incidents"
+    label: "Open-source core products"
+  - value: "3000+"
+    label: "Hosts running mxcwpp"
 
 label_solution: "What we built"
 label_outcomes: "Outcomes"
 filter_all_label: "All"
 filter_empty_label: "No cases in this category yet."
 cta_title: "Want to be the next case study?"
-cta_subtitle: "Security, engineering, e-commerce, or training — tell us about your scenario."
+cta_subtitle: "Security or engineering — tell us about your scenario."
 cta_label: "Talk to us"
 
 # Category filter
@@ -30,14 +30,10 @@ categories:
     label: "Cybersecurity"
   - key: "engineering"
     label: "Engineering"
-  - key: "commerce"
-    label: "Commerce"
-  - key: "training"
-    label: "Training"
 
 cases:
-  - title: "Overseas subsidiary security operations · UK-listed group"
-    customer: "Japan subsidiary of a UK-listed group (anonymized)"
+  - title: "Overseas subsidiary security operations · multinational group"
+    customer: "Overseas subsidiary of a multinational group (anonymized)"
     category: "security"
     tags: ["Security", "Managed Service"]
     challenge: "An overseas subsidiary without a dedicated security team faced both group compliance and operational pressure, and needed unified workload protection plus continuous compliance."
@@ -91,77 +87,4 @@ cases:
         label: "Same engineering exported to finance / gaming / blockchain / OA"
       - value: "Internal"
         label: "Our most demanding customer is ourselves"
-
-  - title: "Host incubation platform · 4-way win"
-    customer: "Independent live-commerce hosts and small teams"
-    category: "commerce"
-    tags: ["Commerce", "Host Incubation"]
-    challenge: "Independent hosts lack inventory, studios, equipment, and operations; factories lack hosts and traffic; middle layers add cost without value."
-    solution:
-      - "Platform sources inventory direct from factories"
-      - "In-house ops team supports scheduling and execution"
-      - "GMV-based revenue share — platform earns a service fee"
-    outcomes:
-      - value: "4-way win"
-        label: "Hosts / platform / factories / consumers"
-      - value: "Zero capex"
-        label: "Hosts go live without their own team"
-      - value: "Sustainable"
-        label: "Service-fee model vs. margin arbitrage"
-
-  - title: "Managed live-commerce operations"
-    customer: "Source factories and personal brands, 10+ accounts"
-    category: "commerce"
-    tags: ["Commerce", "Managed Service"]
-    challenge: "Factories have inventory but no broadcast experience; personal brands don't want to build internal teams. They need fully managed accounts taken from zero to steady state."
-    solution:
-      - "Account buildout and brand persona"
-      - "Selection / scheduling / paid traffic / data review"
-      - "Host matching and training"
-      - "Monthly review and strategy iteration"
-    outcomes:
-      - value: "10+"
-        label: "Managed accounts in operation"
-      - value: "Factory + brand"
-        label: "Both segments served"
-      - value: "Multi-category"
-        label: "Apparel / 3C / food"
-
-  - title: "Live-stream studio setup & full-lifecycle co-pilot"
-    customer: "Independent hosts / small merchants"
-    category: "commerce"
-    tags: ["Commerce", "Studio Setup", "Co-pilot"]
-    challenge: "Want to start live commerce but don't know where to begin — capex is high, lighting and gear are hard to dial in, SKUs and listings are messy, and there's no one for customer service or fulfillment. They need a partner that takes them from zero to steady state."
-    solution:
-      - "Studio hardware setup, lighting and gear calibration"
-      - "SKU selection, pricing, and listing configuration"
-      - "Host training and on-site co-piloting"
-      - "Customer-service scripts and after-sales flow"
-      - "Fulfillment and inventory scheduling"
-      - "Continuous review and lifecycle optimization"
-    outcomes:
-      - value: "0 → steady"
-        label: "Full path from launch to daily operations"
-      - value: "End-to-end"
-        label: "Hardware + selection + host + CS + fulfillment"
-      - value: "Co-pilot"
-        label: "Ongoing optimization, not one-shot delivery"
-
-  - title: "Commercial photography & video editing training"
-    customer: "Individual e-commerce practitioners"
-    category: "training"
-    tags: ["Training", "Digital Content"]
-    challenge: "Live commerce exploded, but small hosts and brands are starved of shoot and edit talent — and most courses are theoretical, not directly reusable."
-    solution:
-      - "Curriculum sourced from our commerce team's real shoots"
-      - "Commercial photography module (portrait / product / studio lighting)"
-      - "Video editing module (short video / live-stream clips)"
-      - "Student outputs become real production assets"
-    outcomes:
-      - value: "3 cohorts"
-        label: "Fully delivered"
-      - value: "20-30/cohort"
-        label: "Per-cohort size"
-      - value: "Practitioner"
-        label: "Outputs used in real commerce business"
 ---

@@ -19,7 +19,7 @@ products:
       label: "正式版"
     description: "在主机、容器、Kubernetes 之间提供统一的安全防护视角。运行时检测、漏洞管理、配置基线、合规审计一站式。社区版完整开源, 企业版面向规模化生产。"
     detail_url: "/products/mxcwpp/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxcwpp"
     contact_url: "/contact/"
     highlights:
       - "主机 · 容器 · Kubernetes 统一防护"
@@ -43,32 +43,32 @@ products:
   - key: "mxcmdb"
     tag: "配置管理 · CMDB"
     name: "mxcmdb"
-    tagline: "开源企业 IT 资产与配置管理数据库"
+    tagline: "开源 IT 资产管理与运维控制台"
     status:
       key: "ga"
       label: "正式版"
-    description: "面向企业 IT 资产与配置数据的统一管理：域名、服务器、应用服务、网络设备、证书等多类型资产，全部纳入同一图谱，可被 mxcwpp、mxid 与外部工单系统直接消费。"
+    description: "把物理服务器、虚拟机、云主机与网络设备的归属登记清楚，并在同一个控制台里完成 SSH 密钥、批量执行、Web 终端与操作审计，目标主机无需安装 Agent。"
     detail_url: "/products/mxcmdb/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/mxcmdb"
     contact_url: "/contact/"
     highlights:
-      - "多类型资产：域名 / 服务器 / 服务 / 设备 / 证书"
-      - "关系图谱与拓扑可视化"
-      - "Agent 自动发现 + Agentless 扫描"
-      - "云资源同步 (阿里 / 腾讯 / AWS)"
-      - "灵活的自定义资产模型"
-      - "完整 REST API + Webhook"
-      - "与 mxcwpp / mxid 原生集成"
-      - "审计追溯与变更历史"
+      - "资产台账：物理机 / 虚拟机 / 云主机 / 网络设备 / 机柜"
+      - "项目、负责人、部门、环境与自定义标签"
+      - "免 Agent 采集：通过 SSH 获取系统与硬件信息"
+      - "SSH 密钥下发、回收与轮换"
+      - "批量命令、剧本编排与文件分发"
+      - "Web 终端与会话录制回放"
+      - "IP 地址管理 (IPAM)"
+      - "审批流程与操作审计"
     editions:
       - name: "社区版 · Community"
         open: true
         label: "AGPL-3.0"
-        description: "完整核心 CMDB 能力，免费开源。"
+        description: "资产管理与运维控制台全部功能，免费开源。"
       - name: "企业版 · Enterprise"
         open: false
         label: "商业授权"
-        description: "高可用、多租户、深度集成与长期支持。"
+        description: "部署支持、定制开发与长期维护。"
 
   - key: "ticketdesk"
     tag: "工单与服务台"
@@ -77,9 +77,9 @@ products:
     status:
       key: "ga"
       label: "正式版"
-    description: "面向 IT、安全与客户支持团队的开源工单系统：多渠道受理、SLA 管理、自动化工作流与客户门户，一套搞定。可与 mxcmdb / mxcwpp / mxid 联动，形成完整的运营闭环。"
+    description: "面向 IT、安全与客户支持团队的开源工单系统：多渠道受理、SLA 管理、自动化工作流与客户门户，一套搞定。可与 mxcwpp / mxid 联动，形成完整的运营闭环。"
     detail_url: "/products/ticketdesk/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/ticketdesk"
     contact_url: "/contact/"
     highlights:
       - "多渠道工单受理 (Web / 邮件 / API / IM)"
@@ -88,12 +88,12 @@ products:
       - "可视化工作流编排"
       - "客户自助门户与知识库"
       - "报表、看板与导出"
-      - "与 CMDB / 安全平台联动"
+      - "与安全平台联动"
       - "完整 REST API"
     editions:
       - name: "社区版 · Community"
         open: true
-        label: "AGPL-3.0"
+        label: "MIT"
         description: "完整工单与服务台能力，免费开源。"
       - name: "企业版 · Enterprise"
         open: false
@@ -109,7 +109,7 @@ products:
       label: "正式版"
     description: "一体化的企业 EIAM 平台，统一身份、访问与合规。社区版开源完整核心能力，企业版面向规模化企业治理与高可用部署。"
     detail_url: "/products/mxid/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxid"
     contact_url: "/contact/"
     highlights:
       - "OAuth 2.0 / OIDC / SAML / SCIM 协议栈"

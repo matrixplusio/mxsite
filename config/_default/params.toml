@@ -37,8 +37,8 @@ preloader = "" # use jpg, png, svg or gif format.
 # Navigation button (right-side CTA)
 [navigation_button]
 enable = true
-label = "开源产品"
-link = "/open-source/"
+label = "联系我们"
+link = "/contact/"
 
 # LLMs Configuration
 # LLMs module: https://github.com/gethugothemes/hugo-modules/tree/master/llms-txt

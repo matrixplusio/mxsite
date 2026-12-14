@@ -3,6 +3,16 @@ title: "mxcwpp"
 meta_title: "mxcwpp — 开源云工作负载保护平台 (CWPP) — MatrixPlus"
 description: "mxcwpp 是面向云原生时代的开源云工作负载保护平台 (CWPP)，统一保护主机、容器、Kubernetes 与 Serverless 工作负载。已在 3000+ 台主机部署运行。"
 date: 2026-06-06
+screenshots:
+  - src: "/images/products/mxcwpp-dashboard.webp"
+    caption: "安全概览"
+  - src: "/images/products/mxcwpp-alerts.webp"
+    caption: "告警中心"
+  - src: "/images/products/mxcwpp-fingerprint.webp"
+    caption: "资产指纹"
+  - src: "/images/products/mxcwpp-baseline.webp"
+    caption: "基线检查任务"
+screenshots_note: "截图来自演示环境，数据为模拟数据。"
 draft: false
 ---
 
@@ -27,7 +37,7 @@ draft: false
 mxcwpp 采用 **控制面 / 数据面 / 检测面 三层分离** 设计，每一层都独立水平扩展，避免单点瓶颈。
 
 {{< mermaid >}}
-graph LR
+graph TB
   subgraph WL[工作负载]
     H[主机]
     C[容器]
@@ -35,40 +45,40 @@ graph LR
     S[Serverless]
   end
 
-  AG[mxcwpp-agent<br/>eBPF · Plugins · 本地检测]
+  AG[mxcwpp-agent&lt;br/&gt;eBPF · Plugins · 本地检测]
 
   H --> AG
   C --> AG
   K --> AG
   S --> AG
 
-  AG -->|gRPC BiDi · mTLS| AC[AgentCenter ×N<br/>接入层 / 命令下发]
+  AG -->|gRPC BiDi · mTLS| AC[AgentCenter ×N&lt;br/&gt;接入层 / 命令下发]
 
   subgraph CP[控制面]
-    MGR[Manager ×N<br/>REST API · JWT · RBAC]
-    REDIS[(Redis<br/>服务发现 · 缓存)]
-    MYSQL[(MySQL<br/>规则 · 任务 · 资产)]
+    MGR[Manager ×N&lt;br/&gt;REST API · JWT · RBAC]
+    REDIS[(Redis&lt;br/&gt;服务发现 · 缓存)]
+    MYSQL[(MySQL&lt;br/&gt;规则 · 任务 · 资产)]
   end
 
   AC <-->|HTTP 控制流| MGR
   MGR <--> REDIS
   MGR <--> MYSQL
 
-  AC -->|8 Topics + DLQ| KAFKA[(Kafka<br/>业务域级数据面)]
+  AC -->|8 Topics + DLQ| KAFKA[(Kafka&lt;br/&gt;业务域级数据面)]
 
-  KAFKA --> CONS[Consumer ×N<br/>CEL · 序列检测 · 富化]
+  KAFKA --> CONS[Consumer ×N&lt;br/&gt;CEL · 序列检测 · 富化]
 
   subgraph DP[检测与存储]
-    ENG[Engine 检测引擎<br/>告警治理 / 关联检测]
-    CH[(ClickHouse<br/>事件 · 指标)]
+    ENG[Engine 检测引擎&lt;br/&gt;告警治理 / 关联检测]
+    CH[(ClickHouse&lt;br/&gt;事件 · 指标)]
   end
 
   CONS --> ENG
   CONS --> CH
   ENG -.->|告警| MGR
 
-  MGR -->|HTTPS| WEB[Web 控制台<br/>SPA + REST API]
-  ENG -.->|外发| SIEM[Syslog / Kafka<br/>SIEM / 工单]
+  MGR -->|HTTPS| WEB[Web 控制台&lt;br/&gt;SPA + REST API]
+  ENG -.->|外发| SIEM[Syslog / Kafka&lt;br/&gt;SIEM / 工单]
 {{< /mermaid >}}
 
 ## 核心能力（7 大模块）
@@ -114,7 +124,7 @@ graph LR
 
 ### 6. 漏洞管理
 
-- 国内最完整的多源 advisory 融合（GitHub / NVD / 国内厂商）
+- 多源 advisory 融合（GitHub / NVD / 国内厂商）
 - 主机 / 容器镜像 / 代码三层漏洞统一视图
 - CVE 优先级排序 + EPSS 接入
 - 修复建议与一键工单转交
@@ -127,11 +137,11 @@ graph LR
 
 ## 与 MatrixPlus 生态联动
 
-mxcwpp 不是孤岛 —— 它与 MatrixPlus 旗下其他三款开源产品天然集成：
+mxcwpp 可以与 MatrixPlus 旗下其他三款开源产品配合使用：
 
 | 联动 | 价值 |
 |------|------|
-| **[mxcmdb](/products/mxcmdb/)** · 资产图谱 | 告警与漏洞直接关联到资产，影响面一目了然 |
+| **[mxcmdb](/products/mxcmdb/)** · 资产台账 | 查清告警主机的负责人、项目与环境 |
 | **[mxid](/products/mxid/)** · 统一身份 | 控制台 SSO、操作审计、API 鉴权 |
 | **[ticketdesk](/products/ticketdesk/)** · 工单 | 告警一键转工单，处置流程闭环 |
 
@@ -155,7 +165,7 @@ mxcwpp 不是孤岛 —— 它与 MatrixPlus 旗下其他三款开源产品天�
 
 ## 已落地案例
 
-- **某英国上市集团日本子公司** —— mxcwpp 企业版 + 2 人驻场，1 年 0 入侵
+- **某跨国集团海外子公司** —— mxcwpp 企业版 + 2 人驻场，1 年 0 入侵
 - **多家政企客户** —— 国家级护网行动期间安全运营支撑
 - **MatrixPlus 自营业务** —— 自营电商体系的全栈防护
 
@@ -163,7 +173,7 @@ mxcwpp 不是孤岛 —— 它与 MatrixPlus 旗下其他三款开源产品天�
 
 ## 开始使用
 
-→ 仓库：[github.com/matrixplusio](https://github.com/matrixplusio)
+→ 仓库：[github.com/matrixplusio/mxcwpp](https://github.com/matrixplusio/mxcwpp)
 → 许可证：AGPL-3.0
 → 文档与部署指南随仓库发布
 

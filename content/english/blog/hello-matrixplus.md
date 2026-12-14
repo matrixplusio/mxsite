@@ -1,31 +1,36 @@
 ---
 title: "Hello, MatrixPlus"
+meta_title: "Hello, MatrixPlus — we are launching"
+description: "MatrixPlus launches, open-sources four core products — mxcwpp, mxid, mxcmdb, ticketdesk — and opens up its security, engineering, commerce, and training capabilities."
 date: 2026-06-06T00:00:00Z
 categories: ["Announcements"]
 category: "story"
 author: "MatrixPlus Team"
-tags: ["matrixplus", "company", "open source", "brand launch"]
+tags: ["matrixplus", "team", "open source", "launch"]
 draft: false
 ---
 
 
 ## Who we are
 
+We have worked the way engineers do since **2021** — whether the line of business is cybersecurity, enterprise IT, e-commerce, or training, an engineering team sits behind every one of them.
 
-Over the past five years, the company has settled into four business lines:
+Over the past five years, the team has settled into four business lines:
 
 - **Cybersecurity** — product engineering, penetration testing, national red-team support, long-term security operations
 - **Software engineering & operations** — custom software, platform buildout, DevOps / SRE, managed operations
 - **E-commerce** — live commerce, managed accounts, host incubation, direct source-factory partnerships
 - **Professional training** — practitioner courses in cybersecurity, e-commerce ops, commercial photography, and video editing
 
+Engineering, training, and operations flow across the lines, so experience from one direction is put straight to work in another.
 
 ## Why MatrixPlus exists
 
-For a long time we used our engineering capability quietly — running one-year-zero-breach security operations for the Japan subsidiary of a UK-listed group, supporting government and enterprise customers across multiple national-level red-team exercises, building our own commerce stack from CRM to supply chain to host platform, training over a thousand students.
+For a long time we used our engineering capability quietly — running one-year-zero-breach security operations for the overseas subsidiary of a multinational group, supporting government and enterprise customers across multiple national-level red-team exercises, building our own commerce stack from CRM to supply chain to host platform, training over a thousand students.
 
 But all of that lacked a unified external brand.
 
+**MatrixPlus is that brand.** It isn't a single product name or a marketing slogan — it's the front door for everything we export to the world. You can buy our products, hire our services, or join our open-source community.
 
 ## Four products, open-sourced
 
@@ -33,17 +38,17 @@ We believe **security infrastructure is only trustworthy when it's open, and eng
 
 | Product | Domain | Repository |
 |---------|--------|------------|
-| [**mxcwpp**](/en/products/mxcwpp/) | Cloud Workload Protection (CWPP) | [GitHub](https://github.com/matrixplusio) |
-| [**mxid**](/en/products/mxid/) | Enterprise Identity & Access Management (EIAM) | [GitHub](https://github.com/matrixplusio) |
-| [**mxcmdb**](/en/products/mxcmdb/) | Configuration Management Database (CMDB) | [GitHub](https://github.com/matrixplusio) |
-| [**ticketdesk**](/en/products/ticketdesk/) | Ticketing and service desk | [GitHub](https://github.com/matrixplusio) |
+| [**mxcwpp**](/en/products/mxcwpp/) | Cloud Workload Protection (CWPP) | [GitHub](https://github.com/matrixplusio/mxcwpp) |
+| [**mxid**](/en/products/mxid/) | Enterprise Identity & Access Management (EIAM) | [GitHub](https://github.com/matrixplusio/mxid) |
+| [**mxcmdb**](/en/products/mxcmdb/) | Configuration Management Database (CMDB) | [GitHub](https://github.com/imkerbos/mxcmdb) |
+| [**ticketdesk**](/en/products/ticketdesk/) | Ticketing and service desk | [GitHub](https://github.com/imkerbos/ticketdesk) |
 
-All four ship under **AGPL-3.0**, in both **Community** and **Enterprise** editions:
+mxcwpp, mxid, and mxcmdb ship under **AGPL-3.0**, ticketdesk under **MIT**, all in both **Community** and **Enterprise** editions:
 
 - **Community Edition** — full core capability, free and open, available to anyone — individuals, small teams, contributors.
 - **Enterprise Edition** — adds HA, multi-tenancy, compliance audit, SLA-backed support, and long-term maintenance on top of the Community Edition for production-scale deployments.
 
-The four products are **designed to compose**: alerts from mxcwpp turn into tickets in ticketdesk; tickets link back to assets in mxcmdb; access flows through mxid for unified authentication. Together they cover an opinionated open-source stack for **assets, security, operations, and identity**.
+The four products are **designed to compose**: alerts from mxcwpp turn into tickets in ticketdesk; host ownership is looked up in mxcmdb; access flows through mxid for unified authentication. Together they cover an opinionated open-source stack for **assets, security, operations, and identity**.
 
 ## What we believe
 
@@ -58,7 +63,7 @@ Four engineering values sit behind the products:
 
 This is a beginning, not a finish. In the near term we will:
 
-1. **Roll out the four open-source repositories** — some modules need cleanup and documentation; they'll land progressively on [github.com/matrixplusio](https://github.com/matrixplusio) over the coming weeks.
+1. **Keep improving the four open-source repositories** — some modules still need cleanup and documentation; see [Open Source](/en/open-source/) for links.
 2. **Publish technical content** — our [Insights](/en/insights/) section will cover security research, engineering practice, industry observation, and team stories on an ongoing basis.
 3. **Fill out the resource library** — datasheets, whitepapers, case studies, and reusable templates will land in the [Resources](/en/resources/) section.
 4. **Recruit partners** — we are actively onboarding technology, ecosystem, channel, and supply-chain partners. See the [Partners page](/en/partners/) for details.

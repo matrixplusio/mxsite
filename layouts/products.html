@@ -84,9 +84,9 @@
                     <div class="grid sm:grid-cols-2 gap-3">
                       {{ range . }}
                         <div class="rounded-xl border border-border dark:border-darkmode-border p-4">
-                          <div class="flex items-center justify-between mb-2">
+                          <div class="flex items-center justify-between gap-3 mb-2">
                             <h4 class="font-semibold text-sm">{{ .name }}</h4>
-                            <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full
+                            <span class="shrink-0 whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full
                               {{ if .open }}bg-emerald-500/10 text-emerald-600 dark:text-emerald-400
                               {{ else }}bg-amber-500/10 text-amber-600 dark:text-amber-400{{ end }}">
                               {{ .label }}
@@ -127,7 +127,7 @@
           {{ range . }}
             <div class="rounded-2xl border border-dashed border-border dark:border-darkmode-border p-6">
               <div class="text-primary dark:text-darkmode-primary text-xs font-semibold tracking-widest uppercase mb-2">{{ .tag }}</div>
-              <h3 class="font-semibold mb-1">{{ .name }}</h3>
+              <h3 class="text-h6 font-semibold mb-1">{{ .name }}</h3>
               {{ with .description }}
                 <p class="text-text-light dark:text-darkmode-text-light text-sm leading-relaxed">{{ . }}</p>
               {{ end }}

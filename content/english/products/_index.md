@@ -19,7 +19,7 @@ products:
       label: "GA"
     description: "A unified security plane across hosts, containers, and Kubernetes. Runtime detection, vulnerability management, configuration baselines, and compliance audit — one platform. Community Edition is fully open source; Enterprise Edition targets production at scale."
     detail_url: "/en/products/mxcwpp/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxcwpp"
     contact_url: "/en/contact/"
     highlights:
       - "Host · container · Kubernetes unified protection"
@@ -43,32 +43,32 @@ products:
   - key: "mxcmdb"
     tag: "Configuration · CMDB"
     name: "mxcmdb"
-    tagline: "Open-source IT asset and configuration database"
+    tagline: "Open-source IT asset management and operations console"
     status:
       key: "ga"
       label: "GA"
-    description: "Unified management for IT assets and configuration data — domains, servers, services, network devices, certificates — all in one graph, consumed natively by mxcwpp, mxid, and downstream ticketing."
+    description: "Keep a clear record of who owns every physical server, VM, cloud host, and network device — and handle SSH keys, batch execution, web terminals, and audit from the same console, with no agent on target hosts."
     detail_url: "/en/products/mxcmdb/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/mxcmdb"
     contact_url: "/en/contact/"
     highlights:
-      - "Multi-type assets: domains / hosts / services / devices / certs"
-      - "Relationship graph and topology visualization"
-      - "Agent-based discovery + agentless scanning"
-      - "Cloud resource sync (Alibaba / Tencent / AWS)"
-      - "Flexible custom asset models"
-      - "Full REST API + webhooks"
-      - "Native integration with mxcwpp / mxid"
-      - "Audit trail and change history"
+      - "Asset inventory: physical / VM / cloud host / network device / cabinet"
+      - "Project, owner, department, environment, and custom tags"
+      - "Agentless collection of system and hardware facts over SSH"
+      - "SSH key deployment, revocation, and rotation"
+      - "Batch commands, playbooks, and file distribution"
+      - "Web terminal with session recording and playback"
+      - "IP address management (IPAM)"
+      - "Approval flow and audit log"
     editions:
       - name: "Community Edition"
         open: true
         label: "AGPL-3.0"
-        description: "Full CMDB core, free and open."
+        description: "Every asset management and operations feature, free and open."
       - name: "Enterprise Edition"
         open: false
         label: "Commercial"
-        description: "HA, multi-tenancy, deep integration, long-term support."
+        description: "Deployment support, custom development, long-term maintenance."
 
   - key: "ticketdesk"
     tag: "Ticketing & Service Desk"
@@ -77,9 +77,9 @@ products:
     status:
       key: "ga"
       label: "GA"
-    description: "Open-source ticketing for IT, security, and customer support teams — multi-channel intake, SLA management, automated workflows, and a customer portal. Works with mxcmdb / mxcwpp / mxid out of the box for a full operations loop."
+    description: "Open-source ticketing for IT, security, and customer support teams — multi-channel intake, SLA management, automated workflows, and a customer portal. Works with mxcwpp / mxid out of the box for a full operations loop."
     detail_url: "/en/products/ticketdesk/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/ticketdesk"
     contact_url: "/en/contact/"
     highlights:
       - "Multi-channel intake (web / email / API / IM)"
@@ -88,12 +88,12 @@ products:
       - "Visual workflow editor"
       - "Customer self-service portal and knowledge base"
       - "Reports, dashboards, and exports"
-      - "Linked to CMDB and security platform"
+      - "Linked to security platform"
       - "Full REST API"
     editions:
       - name: "Community Edition"
         open: true
-        label: "AGPL-3.0"
+        label: "MIT"
         description: "Full ticketing and service desk, free and open."
       - name: "Enterprise Edition"
         open: false
@@ -109,7 +109,7 @@ products:
       label: "GA"
     description: "A unified Enterprise IAM platform — identity, access, and compliance in one source of truth. Community Edition open-sources the core; Enterprise Edition targets enterprise-scale governance with HA and long-term support."
     detail_url: "/en/products/mxid/"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxid"
     contact_url: "/en/contact/"
     highlights:
       - "OAuth 2.0 / OIDC / SAML / SCIM stack"

@@ -1,0 +1,5 @@
+Contact: mailto:contact@matrixplus.io
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: zh, en
+Canonical: https://www.matrixplus.io/.well-known/security.txt
+Policy: https://github.com/matrixplusio/mxcwpp/blob/main/SECURITY.md

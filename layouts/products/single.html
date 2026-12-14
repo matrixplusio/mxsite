@@ -1,0 +1,49 @@
+{{ define "main" }}
+  {{/* 不用 page-header：它会把标题首字母大写，mxcwpp 会变成 Mxcwpp */}}
+  <section>
+    <div class="container text-center">
+      <div class="from-body to-light dark:from-darkmode-body dark:to-darkmode-light rounded-2xl bg-gradient-to-b px-8 py-14">
+        <h1>{{ .Title }}</h1>
+        {{ with .Description }}
+          <p class="mx-auto mt-4 max-w-3xl text-lg leading-relaxed">{{ . }}</p>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  {{ with .Params.screenshots }}
+    <section class="pt-10">
+      <div class="container">
+        <div class="row justify-center">
+          <div class="lg:col-10">
+            <div class="grid gap-6 md:grid-cols-2">
+              {{ range . }}
+                <figure>
+                  <a href="{{ .src | relURL }}" target="_blank" rel="noopener" class="block overflow-hidden rounded-xl border border-border dark:border-darkmode-border transition hover:shadow-lg">
+                    <img src="{{ .src | relURL }}" alt="{{ $.Title }} · {{ .caption }}" width="1600" height="1000" loading="lazy" class="block h-auto w-full" />
+                  </a>
+                  <figcaption class="mt-2 text-center text-sm text-text-light dark:text-darkmode-text-light">{{ .caption }}</figcaption>
+                </figure>
+              {{ end }}
+            </div>
+            {{ with $.Params.screenshots_note }}
+              <p class="mt-4 text-center text-xs text-text-light dark:text-darkmode-text-light">{{ . }}</p>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+    </section>
+  {{ end }}
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          <div class="content">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

@@ -53,5 +53,7 @@ topics:
     description: "Internal interviews, case retrospectives, team culture, and behind-the-scenes — what engineering-driven business looks like up close."
     upcoming:
       - "One year on site, zero breaches: a security operations review"
+      - "A day at the live-commerce studio"
+      - "MatrixPlus's first hiring round"
       - "Why our training has no slideware"
 ---

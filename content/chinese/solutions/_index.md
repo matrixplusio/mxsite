@@ -1,20 +1,20 @@
 ---
 title: "行业解决方案"
 meta_title: "行业解决方案 — MatrixPlus"
-description: "围绕安全、研发、电商、培训四大能力，MatrixPlus 为不同行业打造组合式解决方案。"
+description: "围绕安全、研发运维与培训能力，MatrixPlus 为不同行业组合解决方案。"
 layout: "solutions"
 draft: false
 
 # Stats 横条
 stats:
-  - value: "6"
+  - value: "5"
     label: "重点覆盖行业"
-  - value: "4"
+  - value: "3"
     label: "可组合能力板块"
-  - value: "10+"
-    label: "在服务客户"
-  - value: "0"
-    label: "锁定客户协议"
+  - value: "4"
+    label: "开源核心产品"
+  - value: "AGPL / MIT"
+    label: "核心产品开源协议"
 
 # 区块文案
 label_offering: "我们的方案"
@@ -62,7 +62,7 @@ solutions:
       - "符合集团总部口径的安全审计报表"
     capabilities: ["mxcwpp", "驻场服务", "代码审计", "安全运营"]
     case_link: "/cases/#security"
-    case_label: "查看英国集团子公司案例"
+    case_label: "查看跨国集团子公司案例"
 
   - key: "internet"
     industry: "互联网 / SaaS"
@@ -76,19 +76,6 @@ solutions:
     capabilities: ["mxcwpp", "DevSecOps", "定制研发", "SRE"]
     case_link: "/cases/#engineering"
     case_label: "查看自营研发案例"
-
-  - key: "live-commerce"
-    industry: "直播电商品牌与工厂"
-    title: "从源头到主播的一体化生态"
-    challenge: "工厂有货但缺达人；品牌方有预算但缺直播能力；个人主播缺货源、缺场地、缺运营。中间环节冗长、效率低、信任成本高。"
-    offering:
-      - "源头工厂 ↔ 直播渠道直连"
-      - "主播孵化平台 (选品 / 排播 / 结算)"
-      - "直播代运营全托管 + 直播间搭建陪跑"
-      - "海外渠道 (Shopee 等) 接入"
-    capabilities: ["代运营", "主播孵化", "直播间搭建", "海外渠道"]
-    case_link: "/cases/#commerce"
-    case_label: "查看电商案例"
 
   - key: "gaming"
     industry: "游戏 / 互动娱乐"
@@ -112,6 +99,15 @@ credentials_team:
   - name: "CISP · 注册信息安全专业人员"
     badge: "CISP"
     description: "团队核心安全工程师持证，覆盖等保咨询、渗透测试与安全审计场景。"
+  - name: "CISP-PTE · 注册信息安全专业人员渗透测试工程师"
+    badge: "CISP-PTE"
+    description: "中国信息安全测评中心的渗透测试专项认证。"
+  - name: "CISSP · Certified Information Systems Security Professional"
+    badge: "CISSP"
+    description: "ISC2 颁发，覆盖安全与风险管理、安全架构、安全运营等八个知识域。"
+  - name: "CCSK · Certificate of Cloud Security Knowledge"
+    badge: "CCSK"
+    description: "云安全联盟（CSA）颁发，覆盖云架构、云治理、数据安全等领域。"
 credentials_company:
     status: "active"
     status_label: "已注册"
@@ -130,23 +126,21 @@ credentials_company:
 
 # 能力组合矩阵 (展示每行业用了哪些业务板块)
 matrix_title: "能力组合矩阵"
-matrix_subtitle: "MatrixPlus 的四大能力板块可以根据行业自由组合，下表展示典型搭配。"
+matrix_subtitle: "安全、研发运维与培训能力可以按行业组合，下表是典型搭配。"
 matrix_industry_header: "行业"
-matrix_columns: ["网络安全", "研发运维", "电子商务", "专业培训"]
+matrix_columns: ["网络安全", "研发运维", "专业培训"]
 matrix_legend_core: "主力能力"
 matrix_legend_support: "辅助能力"
 matrix_legend_none: "暂无 / 不适用"
 matrix:
   - industry: "金融"
-    marks: ["core", "support", "none", "support"]
+    marks: ["core", "support", "support"]
   - industry: "政府 / 央国企"
-    marks: ["core", "support", "none", "support"]
+    marks: ["core", "support", "support"]
   - industry: "跨国企业"
-    marks: ["core", "support", "none", "none"]
+    marks: ["core", "support", "none"]
   - industry: "互联网 / SaaS"
-    marks: ["core", "core", "none", "support"]
-  - industry: "直播电商品牌与工厂"
-    marks: ["none", "support", "core", "support"]
+    marks: ["core", "core", "support"]
   - industry: "游戏 / 互动娱乐"
-    marks: ["core", "core", "none", "none"]
+    marks: ["core", "core", "none"]
 ---

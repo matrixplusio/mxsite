@@ -78,8 +78,10 @@ categories:
     status:
       key: "active"
       label: "稳定合作"
+    description: "直播电商业务的供应链合作，与多地源头工厂稳定对接，覆盖服装、3C、食品等高频品类。"
     we_offer:
       - "稳定的直播渠道与流量"
+      - "直播间设备与场地 (自有直播基地)"
       - "代运营与主播孵化"
       - "数据复盘与选品建议"
     we_seek:
@@ -87,9 +89,10 @@ categories:
       - "白牌商品供应商"
       - "海外品牌 OEM / ODM"
     partners:
-        note: "服装、3C 等品类"
-        note: "3C、电子配件等品类"
+      - name: "源头工厂 · 服装纺织"
         note: "服装、纺织品等品类"
+      - name: "源头工厂 · 3C 电子"
+        note: "3C、电子配件等品类"
 
 # Logo 墙 (留接口, 有 logo 才填; 现在空就不渲染)
 partners_logos_title: "已合作伙伴"

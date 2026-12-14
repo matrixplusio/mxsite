@@ -1,31 +1,36 @@
 ---
 title: "Hello, MatrixPlus"
+meta_title: "Hello, MatrixPlus — 我们正式发布"
+description: "MatrixPlus 正式发布，开源 mxcwpp、mxid、mxcmdb、ticketdesk 四款核心产品，并把安全、研发、电商与培训四个方向的能力对外开放。"
 date: 2026-06-06T00:00:00Z
 categories: ["公告"]
 category: "story"
 author: "MatrixPlus 团队"
-tags: ["matrixplus", "公司动态", "开源", "品牌发布"]
+tags: ["matrixplus", "团队动态", "开源", "发布"]
 draft: false
 ---
 
 
 ## 我们是谁
 
+我们从 **2021 年**开始以「工程驱动」的方式做事 —— 不论是网络安全、企业 IT、电子商务还是专业培训，每一条业务线背后都站着一支工程师团队。
 
-经过五年的发展，公司形成了四大业务板块：
+经过五年的发展，我们形成了四个业务方向：
 
 - **网络安全** —— 安全产品研发、渗透测试、护网行动驻场、长期安全运营
 - **软件研发与运维** —— 定制软件、平台开发、DevOps / SRE、运维托管
 - **电子商务** —— 直播带货、代运营、主播孵化、源头工厂直连
 - **专业培训** —— 网络安全、电商运营、商业摄影与视频剪辑等实战课程
 
+研发、培训、运营在四个方向之间灵活流动，一个方向的经验直接用到另一个方向。
 
 ## 为什么有 MatrixPlus
 
-很长一段时间里，我们把工程能力默默地用在客户项目和自营业务上 —— 给某英国上市集团的日本子公司做了 1 年零入侵的安全运营，给政企客户做了多次国家级护网行动，自营电商体系从 CRM、供应链到主播平台一套自研，培训了上千名学员……
+很长一段时间里，我们把工程能力默默地用在客户项目和自营业务上 —— 给某跨国集团的海外子公司做了 1 年零入侵的安全运营，给政企客户做了多次国家级护网行动，自营电商体系从 CRM、供应链到主播平台一套自研，培训了上千名学员……
 
 但这些能力一直没有一个统一的对外品牌。
 
+**MatrixPlus 就是这个品牌。** 它不是某条业务线的产品名，也不是营销概念，而是我们对外输出工程能力的总入口 —— 你可以买我们的产品，也可以使用我们的服务，还可以参与我们的开源社区。
 
 ## 首批开源四款产品
 
@@ -33,17 +38,17 @@ draft: false
 
 | 产品 | 定位 | 仓库 |
 |------|------|------|
-| [**mxcwpp**](/products/mxcwpp/) | 云工作负载保护平台 (CWPP) | [GitHub](https://github.com/matrixplusio) |
-| [**mxid**](/products/mxid/) | 企业身份与访问管理 (EIAM) | [GitHub](https://github.com/matrixplusio) |
-| [**mxcmdb**](/products/mxcmdb/) | 企业 IT 资产与配置管理 (CMDB) | [GitHub](https://github.com/matrixplusio) |
-| [**ticketdesk**](/products/ticketdesk/) | 工单与服务台 | [GitHub](https://github.com/matrixplusio) |
+| [**mxcwpp**](/products/mxcwpp/) | 云工作负载保护平台 (CWPP) | [GitHub](https://github.com/matrixplusio/mxcwpp) |
+| [**mxid**](/products/mxid/) | 企业身份与访问管理 (EIAM) | [GitHub](https://github.com/matrixplusio/mxid) |
+| [**mxcmdb**](/products/mxcmdb/) | 企业 IT 资产与配置管理 (CMDB) | [GitHub](https://github.com/imkerbos/mxcmdb) |
+| [**ticketdesk**](/products/ticketdesk/) | 工单与服务台 | [GitHub](https://github.com/imkerbos/ticketdesk) |
 
-四款产品**都采用 AGPL-3.0 协议**开源，并都提供**社区版**与**企业版**双轨：
+mxcwpp、mxid、mxcmdb 采用 **AGPL-3.0**，ticketdesk 采用 **MIT**，并都提供**社区版**与**企业版**双轨：
 
 - **社区版** —— 完整核心能力，免费开源，个人、小团队、社区贡献者都可自由使用。
 - **企业版** —— 在社区版之上提供高可用、多租户、合规审计、SLA 工单与长期支持，面向规模化生产场景。
 
-更关键的是，这四款产品**天然集成**：mxcwpp 告警可以一键转为 ticketdesk 工单，工单可以关联 mxcmdb 中的资产，所有访问通过 mxid 统一身份认证。四款产品在一起，是一套覆盖「资产 / 安全 / 运营 / 身份」的完整开源底座。
+更关键的是，这四款产品**可以配合使用**：mxcwpp 告警可以一键转为 ticketdesk 工单，主机归属在 mxcmdb 中查询，所有访问通过 mxid 统一身份认证。四款产品在一起，是一套覆盖「资产 / 安全 / 运营 / 身份」的完整开源底座。
 
 ## 我们相信什么
 
@@ -58,7 +63,7 @@ draft: false
 
 这是一个开始，不是结束。短期内我们会做几件事：
 
-1. **逐步开源四款产品的核心仓库** —— 部分模块需要清理与文档化，会在未来几周陆续推送到 [github.com/matrixplusio](https://github.com/matrixplusio)。
+1. **持续完善四款产品的开源仓库** —— 部分模块还需要清理与文档化，仓库入口见[开源产品](/open-source/)。
 2. **持续发布技术内容** —— 我们的[智库](/insights/)会围绕安全研究、工程实践、行业观察与团队故事更新。
 3. **完善资料库** —— [资源中心](/resources/)将陆续上线产品手册、白皮书、案例研究与可复用模板。
 4. **招募合作伙伴** —— 技术、生态、渠道、源头供应链四类合作我们都在积极对接，详情见[合作伙伴页面](/partners/)。

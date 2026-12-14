@@ -39,14 +39,14 @@
               </div>
               <h3 class="text-h5 mb-2">{{ T "contact_github_title" | default "GitHub" }}</h3>
               <p class="text-text-light dark:text-darkmode-text-light mb-3 text-sm">
-                {{ T "contact_github_desc" | default "Open issues, pull requests, and discussions for our open-source projects." }}
+                {{ T "contact_github_desc" | default "Issues and pull requests for our open-source projects." }}
               </p>
               <span class="text-primary dark:text-darkmode-primary font-medium group-hover:underline">
                 github.com/matrixplusio
               </span>
             </a>
 
-            <!-- Sales / partnerships card -->
+            <!-- Demo card -->
             <div class="rounded-2xl border border-border dark:border-darkmode-border bg-light dark:bg-darkmode-light p-8">
               <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary dark:bg-darkmode-primary/10 dark:text-darkmode-primary">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -56,13 +56,16 @@
                   <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                 </svg>
               </div>
-              <h3 class="text-h5 mb-2">{{ T "contact_sales_title" | default "Enterprise inquiries" }}</h3>
+              <h3 class="text-h5 mb-2">{{ T "contact_demo_title" }}</h3>
               <p class="text-text-light dark:text-darkmode-text-light mb-3 text-sm">
-                {{ T "contact_sales_desc" | default "Evaluating mxid or mxcwpp for your organization? Email us with a one-paragraph brief of your scenario." }}
+                {{ T "contact_demo_desc" }}
               </p>
-              <a href="mailto:contact@matrixplus.io?subject=Enterprise%20inquiry"
+              {{/* urlquery 把空格编成 +，邮件客户端会原样显示，所以换成 %20 */}}
+              {{ $subject := replace (T "contact_demo_subject" | urlquery) "+" "%20" }}
+              {{ $body := replace (T "contact_demo_body" | urlquery) "+" "%20" }}
+              <a href="{{ printf "mailto:contact@matrixplus.io?subject=%s&body=%s" $subject $body | safeURL }}"
                  class="text-primary dark:text-darkmode-primary font-medium hover:underline">
-                contact@matrixplus.io →
+                {{ T "contact_demo_cta" }}
               </a>
             </div>
 
@@ -79,6 +82,8 @@
               </div>
               <h3 class="text-h5 mb-2">{{ T "contact_company_title" | default "Company" }}</h3>
               <p class="text-text-light dark:text-darkmode-text-light mb-3 text-sm">
+                {{ T "contact_company_legal" | default "MatrixPlus" }}<br>
+                {{ T "contact_company_location" }}
               </p>
               <span class="text-text-light dark:text-darkmode-text-light text-xs">
                 {{ T "contact_response_note" | default "We typically respond within 1–2 business days." }}

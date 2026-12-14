@@ -122,10 +122,10 @@
                     <div class="mt-6 grid sm:grid-cols-2 gap-4">
                       {{ range . }}
                         <div class="rounded-xl border border-border dark:border-darkmode-border p-4">
-                          <div class="flex items-center justify-between mb-2">
-                            <h4 class="font-semibold">{{ .name }}</h4>
+                          <div class="flex items-center justify-between gap-3 mb-2">
+                            <h4 class="text-base font-semibold">{{ .name }}</h4>
                             {{ with .license }}
-                              <span class="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full
+                              <span class="shrink-0 whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full
                                 {{ if .open }}bg-emerald-500/10 text-emerald-600 dark:text-emerald-400
                                 {{ else }}bg-amber-500/10 text-amber-600 dark:text-amber-400{{ end }}">
                                 {{ .label }}
@@ -188,7 +188,7 @@
                 {{ .index }}
               </div>
               <div>
-                <h3 class="font-semibold mb-1">{{ .title }}</h3>
+                <h3 class="text-h6 font-semibold mb-1">{{ .title }}</h3>
                 <p class="text-text-light dark:text-darkmode-text-light text-sm leading-relaxed">{{ .description }}</p>
               </div>
             </div>
@@ -216,7 +216,7 @@
           {{ range . }}
             <div class="rounded-2xl border border-border dark:border-darkmode-border p-6 text-center">
               <div class="text-2xl mb-3">{{ .icon }}</div>
-              <h3 class="font-semibold mb-1">{{ .title }}</h3>
+              <h3 class="text-h6 font-semibold mb-1">{{ .title }}</h3>
               <p class="text-text-light dark:text-darkmode-text-light text-sm leading-relaxed">{{ .description }}</p>
             </div>
           {{ end }}
@@ -233,7 +233,7 @@
         <div class="absolute inset-0 pointer-events-none opacity-20"
              style="background-image: radial-gradient(circle at 10% 30%, rgba(255,255,255,0.6) 0, transparent 30%), radial-gradient(circle at 90% 70%, rgba(255,255,255,0.4) 0, transparent 35%);"></div>
         <div class="relative">
-          <h2 class="text-h3 font-bold mb-3">
+          <h2 class="text-h3 font-bold mb-3 text-white">
             {{ .Params.cta_title | default "把开放标准带到您的下一个项目" }}
           </h2>
           <p class="text-white/85 mb-7 max-w-2xl mx-auto">

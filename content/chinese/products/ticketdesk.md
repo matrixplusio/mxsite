@@ -10,11 +10,11 @@ draft: false
 
 **ticketdesk** 是 MatrixPlus 开源的**项目化工单与告警联动系统**，专为运维、安全与研发团队设计 —— **一切问题都是工单，一切告警都必须被跟进。**
 
-它把 Jira-like 工单能力、告警自动建单、可视化流程引擎与权限审批合并到一个平台，覆盖问题从"被发现"到"被关闭"的完整闭环；通过与 mxcmdb / mxcwpp / mxid 的原生集成，可以让一条告警自动关联资产、生成工单、走完审批流，并落到正确的工程师手里。
+它把 Jira-like 工单能力、告警自动建单、可视化流程引擎与权限审批合并到一个平台，覆盖问题从"被发现"到"被关闭"的完整闭环；一条告警进来，可以自动生成工单、走完审批流，并落到正确的工程师手里。
 
 ## 关键指标
 
-- **AGPL-3.0** 开源协议（社区版）
+- **MIT** 开源协议（社区版）
 - **双版本** 社区版 + 企业版
 - **6 类工单**：Epic / Task / Bug / Fault / Change / ServiceRequest
 - **多告警源**：Prometheus / Alertmanager / 夜莺 N9E / 自定义 Webhook
@@ -58,7 +58,6 @@ graph LR
   ISSUE <--> MYSQL[(MySQL 8)]
   ISSUE <--> REDIS[(Redis 7)]
 
-  ISSUE -.->|关联资产| MXCMDB[mxcmdb]
   ISSUE -.->|SSO / 权限| MXID[mxid]
 {{< /mermaid >}}
 
@@ -110,7 +109,6 @@ graph LR
 | 联动 | 价值 |
 |------|------|
 | **[mxcwpp](/products/mxcwpp/)** · 安全告警 | 安全告警一键转工单，处置全程可追溯 |
-| **[mxcmdb](/products/mxcmdb/)** · 资产图谱 | 工单关联到具体资产 / 服务 / 域名 |
 | **[mxid](/products/mxid/)** · 统一身份 | SSO 登录 + RBAC 同步 + 操作审计 |
 
 ## 部署形态
@@ -142,8 +140,8 @@ graph LR
 
 ## 开始使用
 
-→ 仓库：[github.com/matrixplusio](https://github.com/matrixplusio)
-→ 许可证：AGPL-3.0
+→ 仓库：[github.com/imkerbos/ticketdesk](https://github.com/imkerbos/ticketdesk)
+→ 许可证：MIT
 → 一键启动：`make prod-d` → 访问 `http://localhost`
 
 需要私有化部署、深度集成、合规审计或长期支持，欢迎[联系我们](/contact/)。

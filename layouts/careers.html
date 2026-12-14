@@ -52,7 +52,7 @@
                 {{ .index }}
               </div>
               <div>
-                <h3 class="font-semibold mb-1">{{ .title }}</h3>
+                <h3 class="text-h6 font-semibold mb-1">{{ .title }}</h3>
                 <p class="text-text-light dark:text-darkmode-text-light text-sm leading-relaxed">{{ .description }}</p>
               </div>
             </div>
@@ -148,7 +148,7 @@
           {{ range . }}
             <div class="rounded-2xl border border-border dark:border-darkmode-border p-6">
               <div class="text-2xl mb-3">{{ .icon }}</div>
-              <h3 class="font-semibold mb-1">{{ .title }}</h3>
+              <h3 class="text-h6 font-semibold mb-1">{{ .title }}</h3>
               <p class="text-text-light dark:text-darkmode-text-light text-sm leading-relaxed">{{ .description }}</p>
             </div>
           {{ end }}
@@ -299,7 +299,7 @@
         <div class="absolute inset-0 pointer-events-none opacity-20"
              style="background-image: radial-gradient(circle at 10% 30%, rgba(255,255,255,0.6) 0, transparent 30%), radial-gradient(circle at 90% 70%, rgba(255,255,255,0.4) 0, transparent 35%);"></div>
         <div class="relative">
-          <h2 class="text-h3 font-bold mb-3">{{ .Params.cta_title | default "把简历发过来" }}</h2>
+          <h2 class="text-h3 font-bold mb-3 text-white">{{ .Params.cta_title | default "把简历发过来" }}</h2>
           <p class="text-white/85 mb-7 max-w-2xl mx-auto">{{ .Params.cta_subtitle | default "无论是工程、安全、运营还是设计，欢迎告诉我们你的故事与作品。" }}</p>
           {{ with .Params.cta_email }}
             <a href="mailto:{{ . }}?subject={{ $.Params.cta_subject | default "[加入我们] · 岗位/方向 · 你的名字" | urlquery }}"

@@ -1,0 +1,54 @@
+{{/* 资源中心的手册 / 白皮书页。同一份页面既给网页看，也给无头 Chrome 打印成 PDF：
+     屏幕上隐藏封面和目录页（hidden print:block），打印时隐藏网页标题区和下载链接。
+     不用主题的 page-header / breadcrumb：它们会对标题做 title-case / capitalize，把 mxcwpp 显示成 Mxcwpp */}}
+{{ define "main" }}
+  {{/* ---------- 打印封面 ---------- */}}
+  <section class="doc-cover hidden print:flex">
+    <div class="doc-cover-top">
+      {{ with resources.Get "images/logo-darkmode.png" }}<img class="doc-cover-logo" src="{{ .RelPermalink }}" alt="MatrixPlus">{{ end }}
+    </div>
+    <div class="doc-cover-main">
+      {{ with .Params.doc_type }}<div class="doc-cover-eyebrow">{{ . }}</div>{{ end }}
+      <h1 class="doc-cover-title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="doc-cover-desc">{{ . }}</p>{{ end }}
+    </div>
+    <div class="doc-cover-bottom">
+      <div>{{ with .Params.version }}{{ if eq site.Language.Lang "en" }}Version {{ . }}{{ else }}版本 {{ . }}{{ end }} · {{ end }}matrixplus.io</div>
+      <div>{{ T "copyright" | default site.Params.copyright | markdownify }}</div>
+    </div>
+  </section>
+
+  {{/* ---------- 打印目录页 ---------- */}}
+  {{ with .TableOfContents }}
+    <section class="doc-toc hidden print:block">
+      <h2 class="doc-toc-title">{{ if eq site.Language.Lang "en" }}Contents{{ else }}目录{{ end }}</h2>
+      {{ . }}
+    </section>
+  {{ end }}
+
+  {{/* ---------- 网页标题区（打印时隐藏） ---------- */}}
+  <section class="print:hidden">
+    <div class="container text-center">
+      <div class="from-body to-light dark:from-darkmode-body dark:to-darkmode-light rounded-2xl bg-gradient-to-b px-8 py-14">
+        <h1>{{ .Title }}</h1>
+        <ul class="mt-6 inline-flex space-x-1">
+          <li><a class="text-primary dark:text-darkmode-primary" href="{{ site.Home.RelPermalink }}">{{ T "home" | default "Home" }}</a><span class="mx-1">/</span></li>
+          {{ with .Parent }}<li><a class="text-primary dark:text-darkmode-primary" href="{{ .RelPermalink }}">{{ .Title }}</a><span class="mx-1">/</span></li>{{ end }}
+          <li><span class="text-primary dark:text-darkmode-primary">{{ .Title }}</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm doc-section">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10 doc-col">
+          <div class="content doc-body">
+            {{ .Content }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

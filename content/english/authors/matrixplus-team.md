@@ -2,6 +2,7 @@
 title: "MatrixPlus Team"
 email: "contact@matrixplus.io"
 image: "/images/avatar.png"
+description: "The team behind MatrixPlus — security and identity engineers."
 social:
   - name: github
     icon: fa-brands fa-github

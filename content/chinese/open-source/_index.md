@@ -29,7 +29,7 @@ projects:
     license: "AGPL-3.0 (社区版) · 商业 (企业版)"
     language: "Go · TypeScript"
     category: "CWPP / 云原生安全"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxcwpp"
     product_url: "/products/mxcwpp/"
     description: "mxcwpp 是面向云原生时代的云工作负载保护平台，提供主机、容器与 Kubernetes 工作负载的统一安全防护视角。社区版完整开源，可审计、可扩展；企业版面向生产规模化客户，提供高可用、多租户与 SLA 支持。"
     features:
@@ -50,7 +50,7 @@ projects:
         points:
           - "全部核心检测与扫描能力"
           - "单机或小集群部署"
-          - "社区文档与 GitHub Discussions 支持"
+          - "社区文档与 GitHub Issues 支持"
           - "对二次开发完全开放"
       - name: "企业版 · Enterprise"
         license:
@@ -67,46 +67,45 @@ projects:
   - key: "mxcmdb"
     tag: "配置管理 · CMDB"
     name: "mxcmdb"
-    tagline: "开源企业 IT 资产与配置管理数据库"
+    tagline: "开源 IT 资产管理与运维控制台"
     status:
       key: "public"
       label: "开源中"
     license: "AGPL-3.0 (社区版) · 商业 (企业版)"
     language: "Go · TypeScript"
     category: "CMDB / 配置管理"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/mxcmdb"
     product_url: "/products/mxcmdb/"
-    description: "把企业 IT 资产 —— 域名、服务器、应用服务、网络设备、证书 —— 全部纳入同一图谱。社区版完整开源，企业版面向规模化与多集团治理。"
+    description: "登记物理服务器、虚拟机、云主机与网络设备的归属，并在同一个控制台完成 SSH 密钥、批量执行、Web 终端与审计，目标主机无需安装 Agent。"
     features:
-      - "多类型资产模型 (域名 / 主机 / 服务 / 设备 / 证书)"
-      - "关系图谱与拓扑可视化"
-      - "Agent 自动发现 + Agentless 扫描"
-      - "云资源同步 (阿里 / 腾讯 / AWS / GCP)"
-      - "自定义资产类型与字段"
-      - "REST API + Webhook"
-      - "与 mxcwpp / mxid / ticketdesk 原生集成"
-      - "审计追溯与变更历史"
+      - "资产台账 (物理机 / 虚拟机 / 云主机 / 网络设备 / 机柜)"
+      - "项目、负责人、部门、环境与自定义标签"
+      - "免 Agent 采集 (通过 SSH)"
+      - "SSH 密钥下发、回收与轮换"
+      - "批量命令、剧本编排与文件分发"
+      - "Web 终端与会话录制回放"
+      - "IP 地址管理 (IPAM)"
+      - "审批流程与操作审计"
     editions:
       - name: "社区版 · Community"
         license:
           open: true
           label: "AGPL-3.0 · 开源"
-        description: "完整核心 CMDB 能力，免费开源。"
+        description: "资产管理与运维控制台全部功能，免费开源。"
         points:
-          - "全部资产模型与图谱能力"
-          - "Agent / 扫描发现引擎"
-          - "REST API 完整开放"
-          - "社区与 GitHub Discussions 支持"
+          - "资产台账与免 Agent 采集"
+          - "SSH 密钥、批量执行与 Web 终端"
+          - "审批、审计与 IPAM"
+          - "GitHub Issues 支持"
       - name: "企业版 · Enterprise"
         license:
           open: false
           label: "商业授权"
-        description: "面向规模化与多集团治理。"
+        description: "面向需要服务保障的组织。"
         points:
-          - "高可用集群与多租户"
-          - "跨集团合并视图与权限隔离"
-          - "深度集成 (ITSM / CI/CD / SIEM)"
-          - "SLA、版本支持与升级保障"
+          - "部署支持与升级保障"
+          - "与现有系统的定制集成"
+          - "长期维护"
 
   - key: "ticketdesk"
     tag: "工单与服务台"
@@ -115,10 +114,10 @@ projects:
     status:
       key: "public"
       label: "开源中"
-    license: "AGPL-3.0 (社区版) · 商业 (企业版)"
+    license: "MIT (社区版) · 商业 (企业版)"
     language: "Go · TypeScript"
     category: "ITSM / 工单系统"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/imkerbos/ticketdesk"
     product_url: "/products/ticketdesk/"
     description: "面向 IT、安全与客户支持团队的开源工单系统：多渠道受理、SLA、自动化工作流与客户门户。社区版完整开源，企业版面向规模化客户服务与合规审计场景。"
     features:
@@ -128,13 +127,13 @@ projects:
       - "可视化工作流编排"
       - "客户自助门户与知识库"
       - "报表、看板与导出"
-      - "与 mxcmdb / mxcwpp / mxid 联动"
+      - "与 mxcwpp / mxid 联动"
       - "完整 REST API"
     editions:
       - name: "社区版 · Community"
         license:
           open: true
-          label: "AGPL-3.0 · 开源"
+          label: "MIT · 开源"
         description: "完整工单与服务台能力，免费开源。"
         points:
           - "工单全生命周期管理"
@@ -149,7 +148,7 @@ projects:
         points:
           - "高可用部署与多租户"
           - "合规审计与证据导出"
-          - "深度集成 (CMDB / 安全平台 / IM)"
+          - "深度集成 (安全平台 / IM)"
           - "SLA、版本支持与升级保障"
 
   - key: "mxid"
@@ -162,7 +161,7 @@ projects:
     license: "AGPL-3.0 (社区版) · 商业 (企业版)"
     language: "Go · TypeScript"
     category: "EIAM / 身份治理"
-    repo_url: "https://github.com/matrixplusio"
+    repo_url: "https://github.com/matrixplusio/mxid"
     product_url: "/products/mxid/"
     description: "mxid 是一体化企业身份与访问管理平台 (EIAM)，统一身份、访问与合规。社区版完整开源核心能力，企业可基于其搭建自有身份底座；企业版面向规模化企业场景，提供高可用、治理、合规与长期支持。"
     features:
@@ -228,9 +227,9 @@ contribute:
   - icon: "🤝"
     title: "Pull Request"
     description: "提交代码贡献，欢迎所有等级。"
-  - icon: "💬"
-    title: "Discussions"
-    description: "在 GitHub Discussions 与团队及社区交流。"
+  - icon: "🔒"
+    title: "安全报告"
+    description: "发现安全问题，请发邮件到 contact@matrixplus.io 私下告知我们。"
 
 cta_title: "把开放标准带到您的下一个项目"
 cta_subtitle: "需要企业版部署、定制集成或长期运营支持？我们在背后做。"

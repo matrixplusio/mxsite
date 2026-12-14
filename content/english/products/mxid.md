@@ -78,7 +78,6 @@ graph LR
   AD -->|LDAP Sync| LIFECYCLE
   SYS -->|SCIM| LIFECYCLE
 
-  AUDIT -.-> CMDB[mxcmdb]
   AUTH -.-> MXSEC[mxcwpp]
 {{< /mermaid >}}
 
@@ -124,7 +123,6 @@ graph LR
 | Integration | Value |
 |-------------|-------|
 | **[mxcwpp](/en/products/mxcwpp/)** · security | Anomalous logins and privilege abuse generate security alerts directly |
-| **[mxcmdb](/en/products/mxcmdb/)** · asset graph | Identities link to assets and entitlements — "who has what access" |
 | **[ticketdesk](/en/products/ticketdesk/)** · ticketing | Access requests run through approval flows with full traceability |
 
 ## Deployment options
@@ -153,7 +151,7 @@ graph LR
 
 ## Get started
 
-→ Repository: [github.com/matrixplusio](https://github.com/matrixplusio)
+→ Repository: [github.com/matrixplusio/mxid](https://github.com/matrixplusio/mxid)
 → License: AGPL-3.0
 → Documentation and deployment guides ship with the repo
 

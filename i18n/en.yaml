@@ -12,15 +12,32 @@ search_initial_message: Type something to search..
 search_navigate: to navigate
 search_select: to select
 search_close: to close
-nav_button: Open Source
+nav_button: Contact us
 privacy: Privacy
 contact_email_title: Email
 contact_email_desc: For partnership, sales, support, or any general inquiry.
 contact_github_title: GitHub
-contact_github_desc: Open issues, pull requests, and discussions for our open-source projects.
-contact_sales_title: Enterprise inquiries
-contact_sales_desc: Evaluating mxid or mxcwpp for your organization? Email us with a one-paragraph brief of your scenario.
+contact_github_desc: Issues and pull requests for our open-source projects.
+contact_demo_title: Book a demo
+contact_demo_desc: An online demo run by an engineer, built around your scenario. The button opens an email with an outline — just fill in your company, product, scale, and preferred time.
+contact_demo_cta: Book a demo →
+contact_demo_subject: Demo request
+contact_demo_body: "Company:\nProduct (mxcwpp / mxid / mxcmdb / ticketdesk):\nHosts or users:\nPreferred time:\nWhat you want to solve:"
 contact_company_title: Company
+contact_company_location: Team members around the world
 contact_response_note: We typically respond within 1–2 business days.
 milestones_title: Milestones
 back_to_top: Back to top
+footer_col_products: Products
+footer_col_services: Services & solutions
+footer_col_company: About
+footer_services: Professional services
+footer_solutions: Industry solutions
+footer_cases: Case studies
+footer_partners: Partners
+footer_open_source: Open source
+footer_commerce: E-commerce & training
+footer_about: About us
+footer_careers: Careers
+footer_insights: Insights
+footer_contact: Contact

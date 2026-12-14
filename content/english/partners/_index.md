@@ -76,8 +76,10 @@ categories:
     status:
       key: "active"
       label: "Stable partnership"
+    description: "Supply-chain partnerships for our live-commerce business — direct cooperation with source factories in multiple regions, across apparel, 3C, food, and more."
     we_offer:
       - "Stable live-commerce channels and traffic"
+      - "Studio and equipment (our own live-commerce studios)"
       - "Managed operations and host incubation"
       - "Data review and selection insights"
     we_seek:
@@ -85,9 +87,10 @@ categories:
       - "White-label goods suppliers"
       - "Overseas brand OEM / ODM"
     partners:
-        note: "Apparel, 3C, and related categories"
-        note: "3C and electronics accessories"
+      - name: "Source factory · Apparel & textiles"
         note: "Apparel and textiles"
+      - name: "Source factory · 3C & electronics"
+        note: "3C and electronics accessories"
 
 # Logo wall (opt-in: empty array means the section is skipped)
 partners_logos_title: "Featured partners"

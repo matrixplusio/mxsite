@@ -10,11 +10,11 @@ draft: false
 
 **ticketdesk** is the MatrixPlus open-source **project-based ticketing and alert orchestration** system, built for ops, security, and engineering teams — **every problem is a ticket, every alert must be followed up.**
 
-It merges Jira-like ticketing, automatic alert-to-ticket, a visual workflow engine, and approval flows into one platform that covers the full lifecycle from "discovered" to "closed". With native integration to mxcmdb / mxcwpp / mxid, an alert can automatically link to assets, generate a ticket, run an approval flow, and land on the right engineer's desk.
+It merges Jira-like ticketing, automatic alert-to-ticket, a visual workflow engine, and approval flows into one platform that covers the full lifecycle from "discovered" to "closed". An incoming alert can automatically generate a ticket, run an approval flow, and land on the right engineer's desk.
 
 ## Key metrics
 
-- **AGPL-3.0** open-source license (Community Edition)
+- **MIT** open-source license (Community Edition)
 - **Two editions** Community + Enterprise
 - **6 ticket types** Epic / Task / Bug / Fault / Change / ServiceRequest
 - **Multi-source alert intake** Prometheus / Alertmanager / Nightingale (N9E) / custom webhooks
@@ -58,7 +58,6 @@ graph LR
   ISSUE <--> MYSQL[(MySQL 8)]
   ISSUE <--> REDIS[(Redis 7)]
 
-  ISSUE -.->|Link assets| MXCMDB[mxcmdb]
   ISSUE -.->|SSO / RBAC| MXID[mxid]
 {{< /mermaid >}}
 
@@ -110,7 +109,6 @@ graph LR
 | Integration | Value |
 |-------------|-------|
 | **[mxcwpp](/en/products/mxcwpp/)** · security alerts | One-click alert-to-ticket with full traceability |
-| **[mxcmdb](/en/products/mxcmdb/)** · asset graph | Tickets link to concrete assets / services / domains |
 | **[mxid](/en/products/mxid/)** · unified identity | SSO login + RBAC sync + operation audit |
 
 ## Deployment options
@@ -142,8 +140,8 @@ graph LR
 
 ## Get started
 
-→ Repository: [github.com/matrixplusio](https://github.com/matrixplusio)
-→ License: AGPL-3.0
+→ Repository: [github.com/imkerbos/ticketdesk](https://github.com/imkerbos/ticketdesk)
+→ License: MIT
 → One-line bootstrap: `make prod-d` → open `http://localhost`
 
 For private deployment, deep integration, audit-grade compliance, or long-term support, [contact us](/en/contact/).

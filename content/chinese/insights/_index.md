@@ -50,8 +50,10 @@ topics:
   - key: "story"
     tag: "Stories"
     title: "团队故事"
-    description: "内部访谈、案例复盘、团队文化与公司日常 —— 工程师团队怎么做生意。"
+    description: "内部访谈、案例复盘、团队文化与日常 —— 工程师团队怎么做生意。"
     upcoming:
       - "驻场 1 年，0 入侵：一段海外安全运营的复盘"
+      - "工程师在直播基地的一天"
+      - "MatrixPlus 第一次招聘"
       - "为什么我们的培训不讲 PPT"
 ---

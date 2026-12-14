@@ -5,7 +5,7 @@ description: "How MatrixPlus collects, uses, and protects information on matrixp
 draft: false
 ---
 
-_Last updated: 2026-06-07 · Effective date: 2026-06-07_
+_Last updated: 2026-12-12 · Effective date: 2026-06-07_
 
 
 We commit to collecting information on a **minimum-necessary** basis and to processing your data in a manner consistent with China's Personal Information Protection Law (PIPL), the Cybersecurity Law, and the EU General Data Protection Regulation (GDPR).
@@ -57,7 +57,7 @@ We **will not**:
 
 | Type | Storage | Retention |
 |------|---------|-----------|
-| Email correspondence | Company email system | As long as necessary for business, up to 2 years |
+| Email correspondence | Team email system | As long as necessary for business, up to 2 years |
 | Website access logs | VPS (Hong Kong, China) | At least 180 days |
 | Resource-download records | Internal CRM | As long as necessary for business, up to 3 years |
 | Commercial contracts and invoices | Internal finance system | As required by China's Accounting Archives regulation, ≥ 10 years |
@@ -70,7 +70,7 @@ We **do not** share your personal information with external third parties, excep
 - As required by laws, regulators, or judicial bodies
 - As necessary to deliver services you have requested, through **authorized processors** (e.g., email delivery, e-signature). We sign data-processing agreements with all such processors, requiring protection at no less a standard than this Policy.
 
-Inside the company, only **roles with a need to know** (sales, customer success, technical support) can access your information when providing service to you, and they are bound by confidentiality.
+Inside the team, only **roles with a need to know** (sales, customer success, technical support) can access your information when providing service to you, and they are bound by confidentiality.
 
 ## 6. Cross-border transfers
 

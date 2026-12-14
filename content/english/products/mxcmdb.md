@@ -1,155 +1,89 @@
 ---
 title: "mxcmdb"
-meta_title: "mxcmdb — Open-source IT asset and configuration database (CMDB) — MatrixPlus"
-description: "mxcmdb consolidates enterprise IT assets — domains, servers, services, network devices, certificates — into one graph, with native integration to mxcwpp, mxid, and ticketdesk."
+meta_title: "mxcmdb — Open-source IT asset management and operations console — MatrixPlus"
+description: "mxcmdb records who owns your servers, VMs, and network devices, and brings SSH keys, batch execution, web terminals, and audit into one console — with no agent on target hosts."
 date: 2026-06-07
 draft: false
 ---
 
 ## Overview
 
-**mxcmdb** is the MatrixPlus open-source **Configuration Management Database (CMDB)**, built for modern IT and security operations. It pulls asset information out of scripts, spreadsheets, and ad-hoc platforms into **one graph**, so mxcwpp, mxid, and ticketdesk can all read from the **same source of truth**.
+**mxcmdb** is the MatrixPlus open-source **IT asset management and operations console**. It first answers "whose machine is this, which project does it belong to, and which environment is it in", then lets operations teams do their daily work in the same place, with an audit trail.
 
-A CMDB should not be a passive database. mxcmdb treats itself as a **developer-facing internal API**: every asset is queryable, subscribable, traversable, and audited.
+Target hosts need **no agent**: collection and operations both run over SSH.
 
-## Key metrics
+## Key facts
 
-- **AGPL-3.0** open-source license (Community Edition)
-- **Two editions** Community + Enterprise
-- **N asset types** Hosts / containers / services / devices / certificates / domains / custom
-- **Multi-cloud sync** Alibaba / Tencent / AWS / GCP / Azure
-- **Dual discovery** Agent reporting + agentless scanning
-- **Full API** REST + Webhook + Terraform Provider
+- **AGPL-3.0** open-source license
+- **Agentless**: collection and operations over SSH
+- **Encrypted secrets**: SSH passwords and cloud account keys stored with AES-GCM
+- **Role-based access**: admin / operator / viewer, with adjustable permissions per role
+- **Two-factor authentication**: MFA for platform users
 
-## Architecture overview
+## Core capabilities
 
-mxcmdb is organized around the **asset graph**, decoupled into four tiers: discovery → model → service → consumption.
+### 1. Asset inventory
 
-{{< mermaid >}}
-graph LR
-  subgraph DISC[Discovery]
-    AG[Agent reporting<br/>Hosts · containers · processes]
-    SCAN[Agentless scanning<br/>Network · certs · ports]
-    CLOUD[Cloud APIs<br/>Alibaba · Tencent · AWS · GCP]
-    MAN[Manual / Excel / Terraform]
-  end
+- Asset types: physical servers, VMs, cloud hosts, network devices, cabinets
+- Ownership: project, owner, department, business group, environment (dev / test / prod)
+- Custom tags
+- Manual entry and bulk import (JSON / CSV)
+- Scheduled liveness checks that mark hosts online or offline
 
-  AG --> ING
-  SCAN --> ING
-  CLOUD --> ING
-  MAN --> ING
+### 2. Agentless collection
 
-  ING[Asset ingestion<br/>Normalize · dedup · relationship inference]
+- System and hardware: OS, kernel, CPU, memory, disk, network, serial number
+- Runtime: processes, listening ports, running services, Docker version
+- History of past collections
 
-  subgraph MODEL[Model]
-    ASSET[(Asset objects<br/>Type · fields · tags)]
-    REL[(Relationship graph<br/>Many-to-many · multi-view)]
-    HIST[(Change history)]
-  end
+### 3. SSH keys and Linux users
 
-  ING --> ASSET
-  ASSET <--> REL
-  ASSET --> HIST
+- Bulk public-key deployment, revocation, and rotation
+- Departure cleanup: remove a leaver's keys in one place
+- Remote Linux user management
 
-  subgraph SVC[Service]
-    API[REST API + GraphQL]
-    HOOK[Webhook]
-    SUB[Subscription]
-    VIZ[Graph visualization]
-  end
+### 4. Batch execution and file distribution
 
-  ASSET --> API
-  REL --> VIZ
-  ASSET --> HOOK
-  ASSET --> SUB
+- Run commands across many hosts at once, with dangerous-command blocking
+- Playbooks: chain multiple steps, with common ones built in
+- Bulk file distribution
 
-  subgraph CON[Consumers]
-    MXSEC[mxcwpp<br/>Alert ↔ asset]
-    MXID[mxid<br/>Identity ↔ entitlement]
-    TICKET[ticketdesk<br/>Ticket ↔ asset]
-    EXT[External ITSM / SIEM]
-  end
+### 5. Web terminal
 
-  API --> MXSEC
-  API --> MXID
-  API --> TICKET
-  HOOK --> EXT
-  SUB --> EXT
-{{< /mermaid >}}
+- Log in to hosts from the browser
+- Session recording and playback
+- See active sessions and disconnect them when needed
 
-## Core capabilities (five modules)
+### 6. Approvals, audit, and IPAM
 
-### 1. Multi-type asset model
-
-- Hosts: physical, VM, container, pod
-- Services: apps, databases, message queues, caches
-- Network: devices, load balancers, CDNs, domains, subdomains
-- Certificates: full SSL/TLS coverage with expiry monitoring
-- Custom types: any business object can be modeled
-
-### 2. Automatic discovery + manual upkeep
-
-- Agent reporting: shares the channel with mxcwpp-agent
-- Agentless network scanning: for devices and certificates
-- Cloud API sync: Alibaba / Tencent / AWS / GCP / Azure
-- Bulk import: Excel / API / Terraform Provider
-
-### 3. Relationship graph and topology
-
-- Many-to-many relationship modeling
-- Three-tier view: business / application / infrastructure
-- Impact analysis and change rehearsal ("if this host moves, what breaks?")
-- Topology visualization (dependency / call / network graph)
-
-### 4. Open interface and events
-
-- Full REST API + GraphQL queries
-- Webhook delivery for change events
-- Asset subscriptions: long-lived listeners filtered by type and tag
-- Terraform Provider for IaC
-
-### 5. Audit and change management
-
-- Full change history (who / when / what)
-- Field-level diff before and after
-- Approval-required changes via ticketdesk integration
-- Immutable audit log
-
-## Integration with the MatrixPlus stack
-
-| Integration | Value |
-|-------------|-------|
-| **[mxcwpp](/en/products/mxcwpp/)** · security | Alerts and vulnerabilities auto-link to assets — blast radius in one glance |
-| **[mxid](/en/products/mxid/)** · unified identity | Identity-to-entitlement matrix — "who can log into which host" |
-| **[ticketdesk](/en/products/ticketdesk/)** · ticketing | Tickets link to assets; changes and incidents are traceable |
+- Operation approvals: submit, review, cancel
+- Audit log searchable by module, action, user, and time
+- IPAM: subnet management, IP allocation and release
 
 ## Deployment options
 
 | Form | Best for |
 |------|----------|
-| **Docker / Compose** | Single-node quick start with bundled PostgreSQL + Redis |
-| **Kubernetes (Helm)** | Multi-replica with high-availability graph storage |
-| **Air-gapped** | Government / regulated, fully offline |
+| **Docker Compose** | Single-node deployment with PostgreSQL, Redis, API, and web |
+| **Private deployment** | Every component runs in your own environment |
+
+## Stack
+
+- **Backend** Go + Gin + GORM
+- **Frontend** React + TypeScript + Ant Design Pro
+- **Storage** PostgreSQL + Redis
 
 ## Where it fits
 
-- Enterprise IT asset inventory and lifecycle
-- Domain and SSL certificate expiry monitoring
-- Asset foundation for security operations (impact analysis)
-- Change management and rehearsal
-- Multi-cloud unified governance
-
-## Live deployments
-
-- **MatrixPlus self-operated business** — unified asset view across engineering, ops, and commerce
-- **Enterprise customers** — paired with mxcwpp for asset inventory and vulnerability impact analysis at government/enterprise customers
-
-→ [Related case studies](/en/cases/#engineering)
+- Taking stock of who owns servers and network devices
+- Managing SSH keys centrally, including departure cleanup
+- Daily operations that need an audit trail
+- IP address planning and allocation
 
 ## Get started
 
-→ Repository: [github.com/matrixplusio](https://github.com/matrixplusio)
+→ Repository: [github.com/imkerbos/mxcmdb](https://github.com/imkerbos/mxcmdb)
 → License: AGPL-3.0
-→ Documentation and deployment guides ship with the repo
+→ Deployment steps are in the repository README
 
-For private deployment, deep ITSM/SIEM integration, or long-term operational support, [contact us](/en/contact/).
+For deployment support, custom integration, or long-term maintenance, [contact us](/en/contact/).

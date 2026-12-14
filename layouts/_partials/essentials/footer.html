@@ -1,51 +1,59 @@
 <footer class="bg-light dark:bg-darkmode-light">
   <div class="container">
-    <div class="row items-center py-10">
-      <div class="lg:col-3 mb-8 text-center lg:mb-0 lg:text-left">
-        <!-- navbar brand/logo -->
-        <a
-          class="navbar-brand inline-block"
-          href="{{ site.Home.RelPermalink }}">
+    <div class="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-6">
+        <a class="navbar-brand inline-block mb-5" href="{{ site.Home.RelPermalink }}">
           {{/* https://github.com/gethugothemes/hugo-modules/tree/master/images */}}
           {{ partial "logo" }}
         </a>
-      </div>
-      <div class="lg:col-6 mb-8 text-center lg:mb-0">
-        <ul>
-          {{ range site.Menus.footer }}
-            <li class="m-3 inline-block">
-              <a
-                {{ if findRE `^http` .URL }}
-                  target="_blank" rel="noopener"
-                {{ end }}
-                href="{{ if findRE `^#` .URL }}
-                  {{ if not $.IsHome }}
-                    {{ site.Home.RelPermalink }}
-                  {{ end }}{{ .URL }}
-                {{ else }}
-                  {{ .URL | relLangURL }}
-                {{ end }}"
-                >{{ .Name }}</a
-              >
-            </li>
-          {{ end }}
+        <p class="mb-5 text-sm leading-relaxed">{{ T "footer_tagline" }}</p>
+        <ul class="space-y-1.5 text-sm">
+          <li><a class="hover:text-primary dark:hover:text-darkmode-primary" href="mailto:contact@matrixplus.io">contact@matrixplus.io</a></li>
         </ul>
-      </div>
-      <div class="lg:col-3 mb-8 text-center lg:mb-0 lg:mt-0 lg:text-right">
-        <ul class="social-icons">
+        <ul class="social-icons mt-5">
           {{ range hugo.Data.social.main }}
             <li>
-              <a
-                target="_blank"
-                aria-label="{{ .name }}"
-                rel="nofollow noopener"
-                href="{{ .link | safeURL }}">
-                <i class="{{ .icon }}"></i>
-              </a>
+              <a target="_blank" aria-label="{{ .name }}" rel="nofollow noopener" href="{{ .link | safeURL }}"><i class="{{ .icon }}"></i></a>
             </li>
           {{ end }}
         </ul>
       </div>
+
+      {{/* 产品列直接读产品页的 front matter，产品增减时页脚自动跟着变 */}}
+      {{ $products := slice }}
+      {{ with site.GetPage "/products" }}{{ $products = .Params.products }}{{ end }}
+      {{ $cols := slice
+        (dict "title" (T "footer_col_services") "links" (slice
+          (dict "name" (T "footer_services") "url" "/services/")
+          (dict "name" (T "footer_solutions") "url" "/solutions/")
+          (dict "name" (T "footer_cases") "url" "/cases/")
+          (dict "name" (T "footer_partners") "url" "/partners/")
+          (dict "name" (T "footer_commerce") "url" "/commerce/")))
+        (dict "title" (T "footer_col_company") "links" (slice
+          (dict "name" (T "footer_about") "url" "/about/")
+          (dict "name" (T "footer_careers") "url" "/careers/")
+          (dict "name" (T "footer_insights") "url" "/insights/")
+          (dict "name" (T "footer_contact") "url" "/contact/")))
+      }}
+      <div class="lg:col-span-2 lg:col-start-7">
+        <h3 class="mb-4 text-sm font-semibold text-text-dark dark:text-darkmode-text-dark">{{ T "footer_col_products" }}</h3>
+        <ul class="space-y-2.5 text-sm">
+          {{ range $products }}
+            <li><a class="hover:text-primary dark:hover:text-darkmode-primary" href="{{ .detail_url | relLangURL }}">{{ .name }}</a></li>
+          {{ end }}
+          <li><a class="hover:text-primary dark:hover:text-darkmode-primary" href="{{ "/open-source/" | relLangURL }}">{{ T "footer_open_source" }}</a></li>
+        </ul>
+      </div>
+      {{ range $cols }}
+        <div class="lg:col-span-2">
+          <h3 class="mb-4 text-sm font-semibold text-text-dark dark:text-darkmode-text-dark">{{ .title }}</h3>
+          <ul class="space-y-2.5 text-sm">
+            {{ range .links }}
+              <li><a class="hover:text-primary dark:hover:text-darkmode-primary" href="{{ .url | relLangURL }}">{{ .name }}</a></li>
+            {{ end }}
+          </ul>
+        </div>
+      {{ end }}
     </div>
   </div>
   <div class="border-border dark:border-darkmode-border border-t py-7">
